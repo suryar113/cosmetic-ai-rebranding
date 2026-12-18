@@ -1,0 +1,4802 @@
+[
+ {
+  "id": "H001",
+  "base": "Darstead",
+  "suffix": "Industries",
+  "sector": "industrial equipment",
+  "biz": "manufactures pumps and valves for factories",
+  "ticker": "DARI",
+  "price": 42.22,
+  "rel_monthly": [
+   0.98661,
+   0.96111,
+   0.96443,
+   1.03693,
+   1.04669,
+   1.0
+  ],
+  "hi52": 1.1285,
+  "lo52": 0.6671,
+  "day_chg": -1.4,
+  "rev_growth": 12.4,
+  "op_margin": 6.7,
+  "pe": 14.0,
+  "de": 0.41,
+  "div": 1.2,
+  "news_t": [
+   "{n} completed a routine refinancing of an existing credit line.",
+   "{n} signed a multi-year supply agreement with a large customer.",
+   "{n} lost a mid-sized contract to a competitor."
+  ]
+ },
+ {
+  "id": "H002",
+  "base": "Dundale",
+  "suffix": "Foods",
+  "sector": "packaged foods",
+  "biz": "makes frozen meals and snack products for supermarkets",
+  "ticker": "DUNF",
+  "price": 16.22,
+  "rel_monthly": [
+   0.86906,
+   1.02253,
+   1.05375,
+   1.00627,
+   0.97145,
+   1.0
+  ],
+  "hi52": 1.3227,
+  "lo52": 0.7783,
+  "day_chg": 1.1,
+  "rev_growth": 19.7,
+  "op_margin": 11.2,
+  "pe": 17.1,
+  "de": 1.24,
+  "div": 1.7,
+  "news_t": [
+   "{n} completed a routine refinancing of an existing credit line.",
+   "{n} recalled a small batch of products.",
+   "{n} raised its full-year revenue guidance last quarter."
+  ]
+ },
+ {
+  "id": "H003",
+  "base": "Jormont",
+  "suffix": "Logistics",
+  "sector": "freight and logistics",
+  "biz": "runs trucking routes and regional warehouses",
+  "ticker": "JORL",
+  "price": 177.22,
+  "rel_monthly": [
+   0.90449,
+   0.95729,
+   0.98851,
+   1.06025,
+   1.05903,
+   1.0
+  ],
+  "hi52": 1.2398,
+  "lo52": 0.8671,
+  "day_chg": -0.4,
+  "rev_growth": 16.1,
+  "op_margin": 7.8,
+  "pe": 20.3,
+  "de": 1.82,
+  "div": 0.4,
+  "news_t": [
+   "{n} will present at an industry conference next month.",
+   "{n} raised its full-year revenue guidance last quarter.",
+   "{n} lost a mid-sized contract to a competitor."
+  ]
+ },
+ {
+  "id": "H004",
+  "base": "Brenstead",
+  "suffix": "Retail",
+  "sector": "home-goods retail",
+  "biz": "operates furniture and home-goods stores",
+  "ticker": "BRER",
+  "price": 106.22,
+  "rel_monthly": [
+   1.02036,
+   0.94412,
+   0.93126,
+   1.00399,
+   1.0239,
+   1.0
+  ],
+  "hi52": 1.2592,
+  "lo52": 0.6812,
+  "day_chg": 1.4,
+  "rev_growth": 15.7,
+  "op_margin": 19.3,
+  "pe": 8.4,
+  "de": 0.65,
+  "div": 3.9,
+  "news_t": [
+   "{n} warned that input costs may pressure margins next year.",
+   "{n} opened a new regional office.",
+   "{n} raised its full-year revenue guidance last quarter."
+  ]
+ },
+ {
+  "id": "H005",
+  "base": "Aldworth",
+  "suffix": "Industries",
+  "sector": "industrial equipment",
+  "biz": "manufactures pumps and valves for factories",
+  "ticker": "ALDI",
+  "price": 99.22,
+  "rel_monthly": [
+   1.1655,
+   1.25639,
+   1.14001,
+   1.1283,
+   1.10365,
+   1.0
+  ],
+  "hi52": 1.2219,
+  "lo52": 0.841,
+  "day_chg": -0.1,
+  "rev_growth": 2.8,
+  "op_margin": 16.5,
+  "pe": 29.9,
+  "de": 1.19,
+  "div": 1.8,
+  "news_t": [
+   "{n} completed a routine refinancing of an existing credit line.",
+   "{n} reduced its debt ahead of schedule.",
+   "{n} lost a mid-sized contract to a competitor."
+  ]
+ },
+ {
+  "id": "H006",
+  "base": "Brenvern",
+  "suffix": "Materials",
+  "sector": "building materials",
+  "biz": "produces cement, gravel and concrete blocks",
+  "ticker": "BREM",
+  "price": 119.22,
+  "rel_monthly": [
+   1.54316,
+   1.4109,
+   1.22536,
+   1.11505,
+   1.04909,
+   1.0
+  ],
+  "hi52": 1.2455,
+  "lo52": 0.8899,
+  "day_chg": -0.9,
+  "rev_growth": 5.4,
+  "op_margin": 10.9,
+  "pe": 12.8,
+  "de": 0.94,
+  "div": 2.6,
+  "news_t": [
+   "{n} will present at an industry conference next month.",
+   "{n} warned that input costs may pressure margins next year.",
+   "{n} raised its full-year revenue guidance last quarter."
+  ]
+ },
+ {
+  "id": "H007",
+  "base": "Nesswick",
+  "suffix": "Brands",
+  "sector": "household products",
+  "biz": "makes cleaning products and paper towels",
+  "ticker": "NESB",
+  "price": 159.22,
+  "rel_monthly": [
+   0.90561,
+   0.91129,
+   0.92513,
+   0.92369,
+   0.99136,
+   1.0
+  ],
+  "hi52": 1.0851,
+  "lo52": 0.7791,
+  "day_chg": 1.4,
+  "rev_growth": 12.9,
+  "op_margin": 17.7,
+  "pe": 23.8,
+  "de": 0.18,
+  "div": 1.5,
+  "news_t": [
+   "{n} completed a routine refinancing of an existing credit line.",
+   "{n} lost a mid-sized contract to a competitor.",
+   "{n} reduced its debt ahead of schedule."
+  ]
+ },
+ {
+  "id": "H008",
+  "base": "Everford",
+  "suffix": "Energy",
+  "sector": "natural gas utility",
+  "biz": "supplies natural gas to homes in three states",
+  "ticker": "EVEE",
+  "price": 142.22,
+  "rel_monthly": [
+   1.00995,
+   0.9476,
+   0.92923,
+   0.98954,
+   1.03145,
+   1.0
+  ],
+  "hi52": 1.0723,
+  "lo52": 0.6587,
+  "day_chg": 1.4,
+  "rev_growth": 13.4,
+  "op_margin": 2.8,
+  "pe": 27.8,
+  "de": 0.34,
+  "div": 3.9,
+  "news_t": [
+   "{n} won a contract with a national retailer.",
+   "{n} completed a routine refinancing of an existing credit line.",
+   "{n} lost a mid-sized contract to a competitor."
+  ]
+ },
+ {
+  "id": "H009",
+  "base": "Vernvern",
+  "suffix": "Materials",
+  "sector": "building materials",
+  "biz": "produces cement, gravel and concrete blocks",
+  "ticker": "VERM",
+  "price": 44.22,
+  "rel_monthly": [
+   1.25585,
+   1.22379,
+   1.14789,
+   1.07892,
+   1.09037,
+   1.0
+  ],
+  "hi52": 1.1687,
+  "lo52": 0.7191,
+  "day_chg": -0.4,
+  "rev_growth": -2.2,
+  "op_margin": 3.0,
+  "pe": 28.9,
+  "de": 0.41,
+  "div": 2.4,
+  "news_t": [
+   "{n} raised its full-year revenue guidance last quarter.",
+   "{n} lost a mid-sized contract to a competitor.",
+   "{n} will present at an industry conference next month."
+  ]
+ },
+ {
+  "id": "H010",
+  "base": "Cortmore",
+  "suffix": "Brands",
+  "sector": "household products",
+  "biz": "makes cleaning products and paper towels",
+  "ticker": "CORB",
+  "price": 25.22,
+  "rel_monthly": [
+   0.81214,
+   0.86751,
+   0.91577,
+   0.88574,
+   0.9578,
+   1.0
+  ],
+  "hi52": 1.1588,
+  "lo52": 0.7197,
+  "day_chg": 0.1,
+  "rev_growth": -9.6,
+  "op_margin": 17.1,
+  "pe": 26.2,
+  "de": 0.26,
+  "div": 2.2,
+  "news_t": [
+   "{n} recalled a small batch of products.",
+   "{n} signed a multi-year supply agreement with a large customer.",
+   "{n} completed a routine refinancing of an existing credit line."
+  ]
+ },
+ {
+  "id": "H011",
+  "base": "Marlwick",
+  "suffix": "Health",
+  "sector": "medical supplies",
+  "biz": "distributes bandages, gloves and hospital supplies",
+  "ticker": "MARH",
+  "price": 32.22,
+  "rel_monthly": [
+   0.92144,
+   0.85012,
+   0.90552,
+   0.93931,
+   0.8944,
+   1.0
+  ],
+  "hi52": 1.2386,
+  "lo52": 0.6678,
+  "day_chg": 0.4,
+  "rev_growth": 22.5,
+  "op_margin": 10.6,
+  "pe": 10.6,
+  "de": 1.16,
+  "div": 1.5,
+  "news_t": [
+   "{n} reduced its debt ahead of schedule.",
+   "{n} recalled a small batch of products.",
+   "{n} opened a new regional office."
+  ]
+ },
+ {
+  "id": "H012",
+  "base": "Fenford",
+  "suffix": "Materials",
+  "sector": "building materials",
+  "biz": "produces cement, gravel and concrete blocks",
+  "ticker": "FENM",
+  "price": 45.22,
+  "rel_monthly": [
+   0.78265,
+   0.83135,
+   0.7856,
+   0.86844,
+   0.86083,
+   1.0
+  ],
+  "hi52": 1.2135,
+  "lo52": 0.804,
+  "day_chg": 0.6,
+  "rev_growth": 6.9,
+  "op_margin": 3.4,
+  "pe": 13.4,
+  "de": 1.71,
+  "div": 1.4,
+  "news_t": [
+   "{n} signed a multi-year supply agreement with a large customer.",
+   "{n} lost a mid-sized contract to a competitor.",
+   "{n} will present at an industry conference next month."
+  ]
+ },
+ {
+  "id": "H013",
+  "base": "Aldford",
+  "suffix": "Logistics",
+  "sector": "freight and logistics",
+  "biz": "runs trucking routes and regional warehouses",
+  "ticker": "ALDL",
+  "price": 79.22,
+  "rel_monthly": [
+   1.20881,
+   1.16462,
+   1.07877,
+   1.02342,
+   1.14847,
+   1.0
+  ],
+  "hi52": 1.2813,
+  "lo52": 0.8413,
+  "day_chg": 0.5,
+  "rev_growth": -5.3,
+  "op_margin": 3.5,
+  "pe": 11.2,
+  "de": 1.64,
+  "div": 0.7,
+  "news_t": [
+   "{n} opened a new regional office.",
+   "{n} reduced its debt ahead of schedule.",
+   "{n} recalled a small batch of products."
+  ]
+ },
+ {
+  "id": "H014",
+  "base": "Everdale",
+  "suffix": "Retail",
+  "sector": "home-goods retail",
+  "biz": "operates furniture and home-goods stores",
+  "ticker": "EVER",
+  "price": 98.22,
+  "rel_monthly": [
+   1.09182,
+   1.12148,
+   1.06596,
+   1.03866,
+   1.01864,
+   1.0
+  ],
+  "hi52": 1.1024,
+  "lo52": 0.685,
+  "day_chg": 0.3,
+  "rev_growth": 8.3,
+  "op_margin": 15.6,
+  "pe": 10.0,
+  "de": 0.78,
+  "div": 3.3,
+  "news_t": [
+   "{n} won a contract with a national retailer.",
+   "{n} lost a mid-sized contract to a competitor.",
+   "{n} completed a routine refinancing of an existing credit line."
+  ]
+ },
+ {
+  "id": "H015",
+  "base": "Fenfield",
+  "suffix": "Brands",
+  "sector": "household products",
+  "biz": "makes cleaning products and paper towels",
+  "ticker": "FENB",
+  "price": 168.22,
+  "rel_monthly": [
+   1.06843,
+   0.96202,
+   0.80892,
+   0.90692,
+   0.96457,
+   1.0
+  ],
+  "hi52": 1.1212,
+  "lo52": 0.803,
+  "day_chg": -0.8,
+  "rev_growth": 2.9,
+  "op_margin": 15.4,
+  "pe": 19.8,
+  "de": 1.11,
+  "div": 1.8,
+  "news_t": [
+   "{n} won a contract with a national retailer.",
+   "{n} lost a mid-sized contract to a competitor.",
+   "{n} completed a routine refinancing of an existing credit line."
+  ]
+ },
+ {
+  "id": "H016",
+  "base": "Bayton",
+  "suffix": "Industries",
+  "sector": "industrial equipment",
+  "biz": "manufactures pumps and valves for factories",
+  "ticker": "BAYI",
+  "price": 118.22,
+  "rel_monthly": [
+   1.01047,
+   1.00728,
+   1.05871,
+   1.04822,
+   0.97067,
+   1.0
+  ],
+  "hi52": 1.3353,
+  "lo52": 0.763,
+  "day_chg": -1.0,
+  "rev_growth": -7.6,
+  "op_margin": 19.5,
+  "pe": 29.7,
+  "de": 1.85,
+  "div": 2.4,
+  "news_t": [
+   "{n} reduced its debt ahead of schedule.",
+   "{n} lost a mid-sized contract to a competitor.",
+   "{n} opened a new regional office."
+  ]
+ },
+ {
+  "id": "H017",
+  "base": "Jorley",
+  "suffix": "Health",
+  "sector": "medical supplies",
+  "biz": "distributes bandages, gloves and hospital supplies",
+  "ticker": "JORH",
+  "price": 116.22,
+  "rel_monthly": [
+   1.03597,
+   0.94761,
+   0.95604,
+   0.87883,
+   0.88923,
+   1.0
+  ],
+  "hi52": 1.2871,
+  "lo52": 0.7458,
+  "day_chg": 0.1,
+  "rev_growth": 23.6,
+  "op_margin": 6.7,
+  "pe": 19.5,
+  "de": 0.4,
+  "div": 0.4,
+  "news_t": [
+   "{n} warned that input costs may pressure margins next year.",
+   "{n} appointed a new independent board member.",
+   "{n} signed a multi-year supply agreement with a large customer."
+  ]
+ },
+ {
+  "id": "H018",
+  "base": "Brendale",
+  "suffix": "Foods",
+  "sector": "packaged foods",
+  "biz": "makes frozen meals and snack products for supermarkets",
+  "ticker": "BREF",
+  "price": 158.22,
+  "rel_monthly": [
+   0.87847,
+   0.92687,
+   0.94114,
+   0.95504,
+   1.00233,
+   1.0
+  ],
+  "hi52": 1.1593,
+  "lo52": 0.9492,
+  "day_chg": 1.1,
+  "rev_growth": -4.5,
+  "op_margin": 9.4,
+  "pe": 12.7,
+  "de": 0.67,
+  "div": 2.0,
+  "news_t": [
+   "{n} lost a mid-sized contract to a competitor.",
+   "{n} opened a new regional office.",
+   "{n} raised its full-year revenue guidance last quarter."
+  ]
+ },
+ {
+  "id": "H019",
+  "base": "Fenmont",
+  "suffix": "Industries",
+  "sector": "industrial equipment",
+  "biz": "manufactures pumps and valves for factories",
+  "ticker": "FENI",
+  "price": 55.22,
+  "rel_monthly": [
+   0.92961,
+   0.88353,
+   0.87306,
+   0.84709,
+   0.86524,
+   1.0
+  ],
+  "hi52": 1.0848,
+  "lo52": 0.7672,
+  "day_chg": -1.5,
+  "rev_growth": -1.9,
+  "op_margin": 2.2,
+  "pe": 28.0,
+  "de": 1.11,
+  "div": 3.5,
+  "news_t": [
+   "{n} reported a one-time charge related to a facility closure.",
+   "{n} completed a routine refinancing of an existing credit line.",
+   "{n} reduced its debt ahead of schedule."
+  ]
+ },
+ {
+  "id": "H020",
+  "base": "Orlstead",
+  "suffix": "Industries",
+  "sector": "industrial equipment",
+  "biz": "manufactures pumps and valves for factories",
+  "ticker": "ORLI",
+  "price": 168.22,
+  "rel_monthly": [
+   0.97268,
+   1.03479,
+   1.01508,
+   1.0472,
+   1.00739,
+   1.0
+  ],
+  "hi52": 1.2714,
+  "lo52": 0.7038,
+  "day_chg": -0.9,
+  "rev_growth": 10.3,
+  "op_margin": 16.4,
+  "pe": 21.0,
+  "de": 1.59,
+  "div": 1.9,
+  "news_t": [
+   "{n} won a contract with a national retailer.",
+   "{n} warned that input costs may pressure margins next year.",
+   "{n} completed a routine refinancing of an existing credit line."
+  ]
+ },
+ {
+  "id": "H021",
+  "base": "Cortdale",
+  "suffix": "Foods",
+  "sector": "packaged foods",
+  "biz": "makes frozen meals and snack products for supermarkets",
+  "ticker": "CORF",
+  "price": 142.22,
+  "rel_monthly": [
+   1.01292,
+   1.1128,
+   1.0239,
+   1.09078,
+   1.02657,
+   1.0
+  ],
+  "hi52": 1.2057,
+  "lo52": 0.7019,
+  "day_chg": 0.6,
+  "rev_growth": -8.6,
+  "op_margin": 14.2,
+  "pe": 15.4,
+  "de": 1.24,
+  "div": 0.6,
+  "news_t": [
+   "{n} warned that input costs may pressure margins next year.",
+   "{n} will present at an industry conference next month.",
+   "{n} won a contract with a national retailer."
+  ]
+ },
+ {
+  "id": "H022",
+  "base": "Quarmore",
+  "suffix": "Logistics",
+  "sector": "freight and logistics",
+  "biz": "runs trucking routes and regional warehouses",
+  "ticker": "QUAL",
+  "price": 69.22,
+  "rel_monthly": [
+   0.91358,
+   0.84274,
+   0.87535,
+   0.89168,
+   0.87152,
+   1.0
+  ],
+  "hi52": 1.158,
+  "lo52": 0.683,
+  "day_chg": 0.7,
+  "rev_growth": 18.6,
+  "op_margin": 7.4,
+  "pe": 16.5,
+  "de": 1.25,
+  "div": 0.1,
+  "news_t": [
+   "{n} reported a one-time charge related to a facility closure.",
+   "{n} signed a multi-year supply agreement with a large customer.",
+   "{n} opened a new regional office."
+  ]
+ },
+ {
+  "id": "H023",
+  "base": "Nessby",
+  "suffix": "Foods",
+  "sector": "packaged foods",
+  "biz": "makes frozen meals and snack products for supermarkets",
+  "ticker": "NESF",
+  "price": 137.22,
+  "rel_monthly": [
+   1.04708,
+   1.05026,
+   0.92471,
+   0.89907,
+   0.97786,
+   1.0
+  ],
+  "hi52": 1.3161,
+  "lo52": 0.6705,
+  "day_chg": -0.7,
+  "rev_growth": 16.5,
+  "op_margin": 9.3,
+  "pe": 21.8,
+  "de": 1.7,
+  "div": 1.3,
+  "news_t": [
+   "{n} warned that input costs may pressure margins next year.",
+   "{n} appointed a new independent board member.",
+   "{n} won a contract with a national retailer."
+  ]
+ },
+ {
+  "id": "H024",
+  "base": "Torwick",
+  "suffix": "Health",
+  "sector": "medical supplies",
+  "biz": "distributes bandages, gloves and hospital supplies",
+  "ticker": "TORH",
+  "price": 69.22,
+  "rel_monthly": [
+   1.10418,
+   1.00379,
+   0.99904,
+   1.02412,
+   0.95507,
+   1.0
+  ],
+  "hi52": 1.3303,
+  "lo52": 0.8739,
+  "day_chg": -0.9,
+  "rev_growth": 12.5,
+  "op_margin": 15.8,
+  "pe": 22.2,
+  "de": 0.12,
+  "div": 2.3,
+  "news_t": [
+   "{n} warned that input costs may pressure margins next year.",
+   "{n} will present at an industry conference next month.",
+   "{n} raised its full-year revenue guidance last quarter."
+  ]
+ },
+ {
+  "id": "H025",
+  "base": "Garford",
+  "suffix": "Foods",
+  "sector": "packaged foods",
+  "biz": "makes frozen meals and snack products for supermarkets",
+  "ticker": "GARF",
+  "price": 61.22,
+  "rel_monthly": [
+   0.73743,
+   0.74055,
+   0.82603,
+   0.9257,
+   1.02293,
+   1.0
+  ],
+  "hi52": 1.253,
+  "lo52": 0.8711,
+  "day_chg": 0.3,
+  "rev_growth": 12.1,
+  "op_margin": 15.2,
+  "pe": 24.9,
+  "de": 1.7,
+  "div": 3.9,
+  "news_t": [
+   "{n} reported a one-time charge related to a facility closure.",
+   "{n} raised its full-year revenue guidance last quarter.",
+   "{n} appointed a new independent board member."
+  ]
+ },
+ {
+  "id": "H026",
+  "base": "Aldwick",
+  "suffix": "Logistics",
+  "sector": "freight and logistics",
+  "biz": "runs trucking routes and regional warehouses",
+  "ticker": "ALDL",
+  "price": 50.22,
+  "rel_monthly": [
+   1.07369,
+   1.15352,
+   1.31732,
+   1.26436,
+   1.17973,
+   1.0
+  ],
+  "hi52": 1.1677,
+  "lo52": 0.7696,
+  "day_chg": -0.0,
+  "rev_growth": 1.3,
+  "op_margin": 9.7,
+  "pe": 16.9,
+  "de": 0.17,
+  "div": 3.7,
+  "news_t": [
+   "{n} warned that input costs may pressure margins next year.",
+   "{n} opened a new regional office.",
+   "{n} signed a multi-year supply agreement with a large customer."
+  ]
+ },
+ {
+  "id": "H027",
+  "base": "Lindwick",
+  "suffix": "Health",
+  "sector": "medical supplies",
+  "biz": "distributes bandages, gloves and hospital supplies",
+  "ticker": "LINH",
+  "price": 151.22,
+  "rel_monthly": [
+   0.85817,
+   0.86312,
+   0.93057,
+   0.95726,
+   1.03284,
+   1.0
+  ],
+  "hi52": 1.1138,
+  "lo52": 0.9419,
+  "day_chg": -0.9,
+  "rev_growth": 18.9,
+  "op_margin": 15.2,
+  "pe": 28.6,
+  "de": 1.04,
+  "div": 0.2,
+  "news_t": [
+   "{n} appointed a new independent board member.",
+   "{n} signed a multi-year supply agreement with a large customer.",
+   "{n} lost a mid-sized contract to a competitor."
+  ]
+ },
+ {
+  "id": "H028",
+  "base": "Jorstead",
+  "suffix": "Industries",
+  "sector": "industrial equipment",
+  "biz": "manufactures pumps and valves for factories",
+  "ticker": "JORI",
+  "price": 122.22,
+  "rel_monthly": [
+   0.80432,
+   0.84242,
+   0.92771,
+   1.08367,
+   1.03894,
+   1.0
+  ],
+  "hi52": 1.1134,
+  "lo52": 0.8508,
+  "day_chg": 0.3,
+  "rev_growth": -8.1,
+  "op_margin": 3.4,
+  "pe": 11.5,
+  "de": 1.38,
+  "div": 0.2,
+  "news_t": [
+   "{n} appointed a new independent board member.",
+   "{n} signed a multi-year supply agreement with a large customer.",
+   "{n} recalled a small batch of products."
+  ]
+ },
+ {
+  "id": "H029",
+  "base": "Cortfield",
+  "suffix": "Retail",
+  "sector": "home-goods retail",
+  "biz": "operates furniture and home-goods stores",
+  "ticker": "CORR",
+  "price": 74.22,
+  "rel_monthly": [
+   1.26655,
+   1.18345,
+   1.12696,
+   1.12465,
+   1.11032,
+   1.0
+  ],
+  "hi52": 1.1805,
+  "lo52": 0.8557,
+  "day_chg": 0.4,
+  "rev_growth": -4.0,
+  "op_margin": 8.2,
+  "pe": 22.9,
+  "de": 1.13,
+  "div": 3.8,
+  "news_t": [
+   "{n} appointed a new independent board member.",
+   "{n} reported a one-time charge related to a facility closure.",
+   "{n} raised its full-year revenue guidance last quarter."
+  ]
+ },
+ {
+  "id": "H030",
+  "base": "Fairdale",
+  "suffix": "Health",
+  "sector": "medical supplies",
+  "biz": "distributes bandages, gloves and hospital supplies",
+  "ticker": "FAIH",
+  "price": 175.22,
+  "rel_monthly": [
+   1.16029,
+   1.2085,
+   1.05436,
+   0.96069,
+   0.99314,
+   1.0
+  ],
+  "hi52": 1.2287,
+  "lo52": 0.6537,
+  "day_chg": -1.1,
+  "rev_growth": 14.9,
+  "op_margin": 12.7,
+  "pe": 9.1,
+  "de": 1.66,
+  "div": 3.5,
+  "news_t": [
+   "{n} recalled a small batch of products.",
+   "{n} opened a new regional office.",
+   "{n} raised its full-year revenue guidance last quarter."
+  ]
+ },
+ {
+  "id": "H031",
+  "base": "Brenfield",
+  "suffix": "Materials",
+  "sector": "building materials",
+  "biz": "produces cement, gravel and concrete blocks",
+  "ticker": "BREM",
+  "price": 121.22,
+  "rel_monthly": [
+   0.94786,
+   0.90509,
+   0.89355,
+   0.95055,
+   0.97337,
+   1.0
+  ],
+  "hi52": 1.0635,
+  "lo52": 0.846,
+  "day_chg": 0.3,
+  "rev_growth": 22.1,
+  "op_margin": 8.5,
+  "pe": 12.4,
+  "de": 1.39,
+  "div": 3.2,
+  "news_t": [
+   "{n} will present at an industry conference next month.",
+   "{n} warned that input costs may pressure margins next year.",
+   "{n} won a contract with a national retailer."
+  ]
+ },
+ {
+  "id": "H032",
+  "base": "Bayvern",
+  "suffix": "Health",
+  "sector": "medical supplies",
+  "biz": "distributes bandages, gloves and hospital supplies",
+  "ticker": "BAYH",
+  "price": 148.22,
+  "rel_monthly": [
+   0.88204,
+   0.85499,
+   0.87937,
+   0.95469,
+   0.96641,
+   1.0
+  ],
+  "hi52": 1.2053,
+  "lo52": 0.8228,
+  "day_chg": -1.2,
+  "rev_growth": 12.4,
+  "op_margin": 14.0,
+  "pe": 21.9,
+  "de": 1.07,
+  "div": 2.2,
+  "news_t": [
+   "{n} will present at an industry conference next month.",
+   "{n} reported a one-time charge related to a facility closure.",
+   "{n} signed a multi-year supply agreement with a large customer."
+  ]
+ },
+ {
+  "id": "H033",
+  "base": "Walvern",
+  "suffix": "Foods",
+  "sector": "packaged foods",
+  "biz": "makes frozen meals and snack products for supermarkets",
+  "ticker": "WALF",
+  "price": 169.22,
+  "rel_monthly": [
+   0.86646,
+   0.95239,
+   1.06538,
+   1.19395,
+   1.07715,
+   1.0
+  ],
+  "hi52": 1.3366,
+  "lo52": 0.9029,
+  "day_chg": 0.8,
+  "rev_growth": 9.1,
+  "op_margin": 9.6,
+  "pe": 14.7,
+  "de": 0.78,
+  "div": 3.0,
+  "news_t": [
+   "{n} lost a mid-sized contract to a competitor.",
+   "{n} reduced its debt ahead of schedule.",
+   "{n} will present at an industry conference next month."
+  ]
+ },
+ {
+  "id": "H034",
+  "base": "Quardale",
+  "suffix": "Brands",
+  "sector": "household products",
+  "biz": "makes cleaning products and paper towels",
+  "ticker": "QUAB",
+  "price": 100.22,
+  "rel_monthly": [
+   0.84763,
+   0.84107,
+   0.84215,
+   0.9129,
+   0.94298,
+   1.0
+  ],
+  "hi52": 1.0986,
+  "lo52": 0.9019,
+  "day_chg": 1.4,
+  "rev_growth": 19.8,
+  "op_margin": 14.7,
+  "pe": 19.7,
+  "de": 1.27,
+  "div": 1.1,
+  "news_t": [
+   "{n} signed a multi-year supply agreement with a large customer.",
+   "{n} lost a mid-sized contract to a competitor.",
+   "{n} completed a routine refinancing of an existing credit line."
+  ]
+ },
+ {
+  "id": "H035",
+  "base": "Dunworth",
+  "suffix": "Materials",
+  "sector": "building materials",
+  "biz": "produces cement, gravel and concrete blocks",
+  "ticker": "DUNM",
+  "price": 26.22,
+  "rel_monthly": [
+   0.96352,
+   0.91758,
+   1.01834,
+   1.03437,
+   0.98143,
+   1.0
+  ],
+  "hi52": 1.3101,
+  "lo52": 0.9492,
+  "day_chg": 0.5,
+  "rev_growth": 9.5,
+  "op_margin": 6.0,
+  "pe": 13.4,
+  "de": 1.94,
+  "div": 1.6,
+  "news_t": [
+   "{n} warned that input costs may pressure margins next year.",
+   "{n} signed a multi-year supply agreement with a large customer.",
+   "{n} will present at an industry conference next month."
+  ]
+ },
+ {
+  "id": "H036",
+  "base": "Nessmont",
+  "suffix": "Foods",
+  "sector": "packaged foods",
+  "biz": "makes frozen meals and snack products for supermarkets",
+  "ticker": "NESF",
+  "price": 157.22,
+  "rel_monthly": [
+   0.95044,
+   0.91979,
+   0.91063,
+   0.92421,
+   0.9468,
+   1.0
+  ],
+  "hi52": 1.1168,
+  "lo52": 0.8378,
+  "day_chg": 0.0,
+  "rev_growth": 20.7,
+  "op_margin": 4.4,
+  "pe": 15.6,
+  "de": 0.28,
+  "div": 1.5,
+  "news_t": [
+   "{n} lost a mid-sized contract to a competitor.",
+   "{n} won a contract with a national retailer.",
+   "{n} opened a new regional office."
+  ]
+ },
+ {
+  "id": "H037",
+  "base": "Yorley",
+  "suffix": "Industries",
+  "sector": "industrial equipment",
+  "biz": "manufactures pumps and valves for factories",
+  "ticker": "YORI",
+  "price": 119.22,
+  "rel_monthly": [
+   1.00843,
+   1.04464,
+   1.10186,
+   0.99294,
+   0.97741,
+   1.0
+  ],
+  "hi52": 1.1453,
+  "lo52": 0.7491,
+  "day_chg": 1.2,
+  "rev_growth": 3.9,
+  "op_margin": 18.4,
+  "pe": 10.3,
+  "de": 1.85,
+  "div": 3.5,
+  "news_t": [
+   "{n} raised its full-year revenue guidance last quarter.",
+   "{n} recalled a small batch of products.",
+   "{n} opened a new regional office."
+  ]
+ },
+ {
+  "id": "H038",
+  "base": "Walby",
+  "suffix": "Industries",
+  "sector": "industrial equipment",
+  "biz": "manufactures pumps and valves for factories",
+  "ticker": "WALI",
+  "price": 151.22,
+  "rel_monthly": [
+   0.825,
+   0.83746,
+   0.8854,
+   0.88072,
+   0.89542,
+   1.0
+  ],
+  "hi52": 1.0607,
+  "lo52": 0.6867,
+  "day_chg": 0.4,
+  "rev_growth": 13.5,
+  "op_margin": 6.3,
+  "pe": 12.1,
+  "de": 1.01,
+  "div": 3.5,
+  "news_t": [
+   "{n} completed a routine refinancing of an existing credit line.",
+   "{n} recalled a small batch of products.",
+   "{n} raised its full-year revenue guidance last quarter."
+  ]
+ },
+ {
+  "id": "H039",
+  "base": "Lindton",
+  "suffix": "Brands",
+  "sector": "household products",
+  "biz": "makes cleaning products and paper towels",
+  "ticker": "LINB",
+  "price": 100.22,
+  "rel_monthly": [
+   0.8177,
+   0.73537,
+   0.77736,
+   0.84389,
+   0.91513,
+   1.0
+  ],
+  "hi52": 1.158,
+  "lo52": 0.8705,
+  "day_chg": 0.7,
+  "rev_growth": 9.7,
+  "op_margin": 13.9,
+  "pe": 29.5,
+  "de": 1.57,
+  "div": 3.2,
+  "news_t": [
+   "{n} recalled a small batch of products.",
+   "{n} completed a routine refinancing of an existing credit line.",
+   "{n} reduced its debt ahead of schedule."
+  ]
+ },
+ {
+  "id": "H040",
+  "base": "Yorby",
+  "suffix": "Energy",
+  "sector": "natural gas utility",
+  "biz": "supplies natural gas to homes in three states",
+  "ticker": "YORE",
+  "price": 180.22,
+  "rel_monthly": [
+   1.07229,
+   1.07964,
+   0.99322,
+   0.91684,
+   1.05701,
+   1.0
+  ],
+  "hi52": 1.2108,
+  "lo52": 0.6962,
+  "day_chg": -0.1,
+  "rev_growth": 14.0,
+  "op_margin": 12.3,
+  "pe": 10.9,
+  "de": 0.1,
+  "div": 0.9,
+  "news_t": [
+   "{n} recalled a small batch of products.",
+   "{n} signed a multi-year supply agreement with a large customer.",
+   "{n} completed a routine refinancing of an existing credit line."
+  ]
+ },
+ {
+  "id": "H041",
+  "base": "Kestford",
+  "suffix": "Energy",
+  "sector": "natural gas utility",
+  "biz": "supplies natural gas to homes in three states",
+  "ticker": "KESE",
+  "price": 152.22,
+  "rel_monthly": [
+   1.11638,
+   1.16872,
+   1.04655,
+   1.0017,
+   0.98004,
+   1.0
+  ],
+  "hi52": 1.0689,
+  "lo52": 0.7658,
+  "day_chg": -1.0,
+  "rev_growth": -9.8,
+  "op_margin": 5.5,
+  "pe": 25.5,
+  "de": 0.52,
+  "div": 0.1,
+  "news_t": [
+   "{n} appointed a new independent board member.",
+   "{n} reported a one-time charge related to a facility closure.",
+   "{n} won a contract with a national retailer."
+  ]
+ },
+ {
+  "id": "H042",
+  "base": "Presdale",
+  "suffix": "Energy",
+  "sector": "natural gas utility",
+  "biz": "supplies natural gas to homes in three states",
+  "ticker": "PREE",
+  "price": 29.22,
+  "rel_monthly": [
+   0.8204,
+   0.82659,
+   0.82174,
+   0.87182,
+   0.9311,
+   1.0
+  ],
+  "hi52": 1.3086,
+  "lo52": 0.8487,
+  "day_chg": 0.6,
+  "rev_growth": 20.7,
+  "op_margin": 8.9,
+  "pe": 12.6,
+  "de": 0.57,
+  "div": 2.0,
+  "news_t": [
+   "{n} completed a routine refinancing of an existing credit line.",
+   "{n} reduced its debt ahead of schedule.",
+   "{n} reported a one-time charge related to a facility closure."
+  ]
+ },
+ {
+  "id": "H043",
+  "base": "Marldale",
+  "suffix": "Foods",
+  "sector": "packaged foods",
+  "biz": "makes frozen meals and snack products for supermarkets",
+  "ticker": "MARF",
+  "price": 58.22,
+  "rel_monthly": [
+   0.90585,
+   0.99139,
+   0.95549,
+   0.95055,
+   0.92703,
+   1.0
+  ],
+  "hi52": 1.0933,
+  "lo52": 0.899,
+  "day_chg": -0.1,
+  "rev_growth": 20.3,
+  "op_margin": 11.5,
+  "pe": 26.8,
+  "de": 0.8,
+  "div": 2.3,
+  "news_t": [
+   "{n} recalled a small batch of products.",
+   "{n} won a contract with a national retailer.",
+   "{n} opened a new regional office."
+  ]
+ },
+ {
+  "id": "H044",
+  "base": "Iversmont",
+  "suffix": "Logistics",
+  "sector": "freight and logistics",
+  "biz": "runs trucking routes and regional warehouses",
+  "ticker": "IVEL",
+  "price": 154.22,
+  "rel_monthly": [
+   0.81292,
+   0.89745,
+   0.88851,
+   0.96957,
+   0.925,
+   1.0
+  ],
+  "hi52": 1.0887,
+  "lo52": 0.8948,
+  "day_chg": 0.9,
+  "rev_growth": 9.7,
+  "op_margin": 3.3,
+  "pe": 24.3,
+  "de": 1.64,
+  "div": 0.1,
+  "news_t": [
+   "{n} appointed a new independent board member.",
+   "{n} lost a mid-sized contract to a competitor.",
+   "{n} signed a multi-year supply agreement with a large customer."
+  ]
+ },
+ {
+  "id": "H045",
+  "base": "Quarby",
+  "suffix": "Foods",
+  "sector": "packaged foods",
+  "biz": "makes frozen meals and snack products for supermarkets",
+  "ticker": "QUAF",
+  "price": 16.22,
+  "rel_monthly": [
+   0.97329,
+   0.96909,
+   0.96354,
+   0.96004,
+   0.99801,
+   1.0
+  ],
+  "hi52": 1.0806,
+  "lo52": 0.8412,
+  "day_chg": 0.9,
+  "rev_growth": 15.8,
+  "op_margin": 12.8,
+  "pe": 23.9,
+  "de": 1.91,
+  "div": 3.0,
+  "news_t": [
+   "{n} reduced its debt ahead of schedule.",
+   "{n} recalled a small batch of products.",
+   "{n} completed a routine refinancing of an existing credit line."
+  ]
+ },
+ {
+  "id": "H046",
+  "base": "Dunby",
+  "suffix": "Retail",
+  "sector": "home-goods retail",
+  "biz": "operates furniture and home-goods stores",
+  "ticker": "DUNR",
+  "price": 47.22,
+  "rel_monthly": [
+   0.89584,
+   0.86913,
+   0.91431,
+   0.9946,
+   0.98697,
+   1.0
+  ],
+  "hi52": 1.2329,
+  "lo52": 0.7057,
+  "day_chg": 0.2,
+  "rev_growth": 5.0,
+  "op_margin": 15.4,
+  "pe": 16.0,
+  "de": 1.98,
+  "div": 4.0,
+  "news_t": [
+   "{n} raised its full-year revenue guidance last quarter.",
+   "{n} lost a mid-sized contract to a competitor.",
+   "{n} opened a new regional office."
+  ]
+ },
+ {
+  "id": "H047",
+  "base": "Aldley",
+  "suffix": "Brands",
+  "sector": "household products",
+  "biz": "makes cleaning products and paper towels",
+  "ticker": "ALDB",
+  "price": 154.22,
+  "rel_monthly": [
+   0.9269,
+   0.88393,
+   0.8879,
+   0.94736,
+   1.0012,
+   1.0
+  ],
+  "hi52": 1.0798,
+  "lo52": 0.8593,
+  "day_chg": -1.5,
+  "rev_growth": 3.4,
+  "op_margin": 18.0,
+  "pe": 22.9,
+  "de": 1.02,
+  "div": 0.1,
+  "news_t": [
+   "{n} won a contract with a national retailer.",
+   "{n} will present at an industry conference next month.",
+   "{n} recalled a small batch of products."
+  ]
+ },
+ {
+  "id": "H048",
+  "base": "Holton",
+  "suffix": "Materials",
+  "sector": "building materials",
+  "biz": "produces cement, gravel and concrete blocks",
+  "ticker": "HOLM",
+  "price": 161.22,
+  "rel_monthly": [
+   1.06583,
+   0.92794,
+   0.95978,
+   1.04487,
+   0.98488,
+   1.0
+  ],
+  "hi52": 1.0665,
+  "lo52": 0.683,
+  "day_chg": -0.9,
+  "rev_growth": 18.9,
+  "op_margin": 2.6,
+  "pe": 18.9,
+  "de": 0.59,
+  "div": 3.1,
+  "news_t": [
+   "{n} recalled a small batch of products.",
+   "{n} reduced its debt ahead of schedule.",
+   "{n} appointed a new independent board member."
+  ]
+ },
+ {
+  "id": "H049",
+  "base": "Aldvern",
+  "suffix": "Materials",
+  "sector": "building materials",
+  "biz": "produces cement, gravel and concrete blocks",
+  "ticker": "ALDM",
+  "price": 50.22,
+  "rel_monthly": [
+   1.03582,
+   0.96736,
+   1.03176,
+   0.94099,
+   0.9996,
+   1.0
+  ],
+  "hi52": 1.1914,
+  "lo52": 0.6535,
+  "day_chg": 0.8,
+  "rev_growth": 15.1,
+  "op_margin": 18.7,
+  "pe": 17.8,
+  "de": 0.79,
+  "div": 3.2,
+  "news_t": [
+   "{n} reported a one-time charge related to a facility closure.",
+   "{n} won a contract with a national retailer.",
+   "{n} opened a new regional office."
+  ]
+ },
+ {
+  "id": "H050",
+  "base": "Eldmont",
+  "suffix": "Materials",
+  "sector": "building materials",
+  "biz": "produces cement, gravel and concrete blocks",
+  "ticker": "ELDM",
+  "price": 84.22,
+  "rel_monthly": [
+   0.84494,
+   0.89939,
+   0.97371,
+   1.00726,
+   1.01517,
+   1.0
+  ],
+  "hi52": 1.1998,
+  "lo52": 0.6556,
+  "day_chg": 1.3,
+  "rev_growth": -9.0,
+  "op_margin": 4.5,
+  "pe": 17.0,
+  "de": 1.63,
+  "div": 3.2,
+  "news_t": [
+   "{n} reduced its debt ahead of schedule.",
+   "{n} will present at an industry conference next month.",
+   "{n} lost a mid-sized contract to a competitor."
+  ]
+ },
+ {
+  "id": "H051",
+  "base": "Ushdale",
+  "suffix": "Health",
+  "sector": "medical supplies",
+  "biz": "distributes bandages, gloves and hospital supplies",
+  "ticker": "USHH",
+  "price": 30.22,
+  "rel_monthly": [
+   1.06394,
+   0.93341,
+   0.9032,
+   0.95124,
+   0.91653,
+   1.0
+  ],
+  "hi52": 1.2213,
+  "lo52": 0.8968,
+  "day_chg": 1.1,
+  "rev_growth": 9.7,
+  "op_margin": 6.3,
+  "pe": 10.3,
+  "de": 1.04,
+  "div": 2.4,
+  "news_t": [
+   "{n} reduced its debt ahead of schedule.",
+   "{n} completed a routine refinancing of an existing credit line.",
+   "{n} warned that input costs may pressure margins next year."
+  ]
+ },
+ {
+  "id": "H052",
+  "base": "Nessstead",
+  "suffix": "Foods",
+  "sector": "packaged foods",
+  "biz": "makes frozen meals and snack products for supermarkets",
+  "ticker": "NESF",
+  "price": 86.22,
+  "rel_monthly": [
+   1.10992,
+   1.01954,
+   1.08417,
+   1.07216,
+   0.98326,
+   1.0
+  ],
+  "hi52": 1.2534,
+  "lo52": 0.9289,
+  "day_chg": 0.6,
+  "rev_growth": 11.0,
+  "op_margin": 15.1,
+  "pe": 19.5,
+  "de": 0.46,
+  "div": 4.0,
+  "news_t": [
+   "{n} raised its full-year revenue guidance last quarter.",
+   "{n} appointed a new independent board member.",
+   "{n} recalled a small batch of products."
+  ]
+ },
+ {
+  "id": "H053",
+  "base": "Walstead",
+  "suffix": "Industries",
+  "sector": "industrial equipment",
+  "biz": "manufactures pumps and valves for factories",
+  "ticker": "WALI",
+  "price": 168.22,
+  "rel_monthly": [
+   0.95136,
+   0.94687,
+   1.01058,
+   0.98923,
+   0.98606,
+   1.0
+  ],
+  "hi52": 1.0728,
+  "lo52": 0.8726,
+  "day_chg": 1.2,
+  "rev_growth": 19.8,
+  "op_margin": 7.2,
+  "pe": 17.2,
+  "de": 0.42,
+  "div": 2.8,
+  "news_t": [
+   "{n} appointed a new independent board member.",
+   "{n} lost a mid-sized contract to a competitor.",
+   "{n} reduced its debt ahead of schedule."
+  ]
+ },
+ {
+  "id": "H054",
+  "base": "Evermont",
+  "suffix": "Energy",
+  "sector": "natural gas utility",
+  "biz": "supplies natural gas to homes in three states",
+  "ticker": "EVEE",
+  "price": 166.22,
+  "rel_monthly": [
+   1.07656,
+   1.00631,
+   1.00568,
+   0.87946,
+   0.8749,
+   1.0
+  ],
+  "hi52": 1.0974,
+  "lo52": 0.8732,
+  "day_chg": 0.3,
+  "rev_growth": -4.8,
+  "op_margin": 9.2,
+  "pe": 16.1,
+  "de": 1.89,
+  "div": 0.3,
+  "news_t": [
+   "{n} raised its full-year revenue guidance last quarter.",
+   "{n} recalled a small batch of products.",
+   "{n} will present at an industry conference next month."
+  ]
+ },
+ {
+  "id": "H055",
+  "base": "Quarvern",
+  "suffix": "Brands",
+  "sector": "household products",
+  "biz": "makes cleaning products and paper towels",
+  "ticker": "QUAB",
+  "price": 96.22,
+  "rel_monthly": [
+   1.05779,
+   0.98823,
+   1.05701,
+   1.05659,
+   1.02968,
+   1.0
+  ],
+  "hi52": 1.1727,
+  "lo52": 0.6942,
+  "day_chg": -1.1,
+  "rev_growth": 9.1,
+  "op_margin": 7.4,
+  "pe": 21.9,
+  "de": 1.65,
+  "div": 2.6,
+  "news_t": [
+   "{n} recalled a small batch of products.",
+   "{n} opened a new regional office.",
+   "{n} won a contract with a national retailer."
+  ]
+ },
+ {
+  "id": "H056",
+  "base": "Fairford",
+  "suffix": "Retail",
+  "sector": "home-goods retail",
+  "biz": "operates furniture and home-goods stores",
+  "ticker": "FAIR",
+  "price": 168.22,
+  "rel_monthly": [
+   1.09583,
+   1.09417,
+   1.06639,
+   0.92511,
+   0.94599,
+   1.0
+  ],
+  "hi52": 1.2884,
+  "lo52": 0.9035,
+  "day_chg": 0.5,
+  "rev_growth": 21.5,
+  "op_margin": 14.5,
+  "pe": 28.3,
+  "de": 1.67,
+  "div": 3.4,
+  "news_t": [
+   "{n} warned that input costs may pressure margins next year.",
+   "{n} signed a multi-year supply agreement with a large customer.",
+   "{n} appointed a new independent board member."
+  ]
+ },
+ {
+  "id": "H057",
+  "base": "Quarmont",
+  "suffix": "Materials",
+  "sector": "building materials",
+  "biz": "produces cement, gravel and concrete blocks",
+  "ticker": "QUAM",
+  "price": 172.22,
+  "rel_monthly": [
+   1.0979,
+   0.99932,
+   1.03572,
+   1.03072,
+   0.98923,
+   1.0
+  ],
+  "hi52": 1.3471,
+  "lo52": 0.9286,
+  "day_chg": 0.2,
+  "rev_growth": 20.7,
+  "op_margin": 5.1,
+  "pe": 23.0,
+  "de": 0.74,
+  "div": 2.6,
+  "news_t": [
+   "{n} reported a one-time charge related to a facility closure.",
+   "{n} will present at an industry conference next month.",
+   "{n} reduced its debt ahead of schedule."
+  ]
+ },
+ {
+  "id": "H058",
+  "base": "Eldstead",
+  "suffix": "Foods",
+  "sector": "packaged foods",
+  "biz": "makes frozen meals and snack products for supermarkets",
+  "ticker": "ELDF",
+  "price": 81.22,
+  "rel_monthly": [
+   1.47773,
+   1.50742,
+   1.25097,
+   1.25062,
+   1.09363,
+   1.0
+  ],
+  "hi52": 1.2874,
+  "lo52": 0.6985,
+  "day_chg": -0.4,
+  "rev_growth": 14.7,
+  "op_margin": 13.7,
+  "pe": 9.3,
+  "de": 1.12,
+  "div": 3.7,
+  "news_t": [
+   "{n} reduced its debt ahead of schedule.",
+   "{n} reported a one-time charge related to a facility closure.",
+   "{n} will present at an industry conference next month."
+  ]
+ },
+ {
+  "id": "H059",
+  "base": "Bayworth",
+  "suffix": "Foods",
+  "sector": "packaged foods",
+  "biz": "makes frozen meals and snack products for supermarkets",
+  "ticker": "BAYF",
+  "price": 170.22,
+  "rel_monthly": [
+   1.18401,
+   1.10475,
+   1.11245,
+   0.98139,
+   1.0,
+   1.0
+  ],
+  "hi52": 1.1563,
+  "lo52": 0.7361,
+  "day_chg": -0.7,
+  "rev_growth": 24.6,
+  "op_margin": 5.9,
+  "pe": 17.2,
+  "de": 0.8,
+  "div": 3.5,
+  "news_t": [
+   "{n} signed a multi-year supply agreement with a large customer.",
+   "{n} appointed a new independent board member.",
+   "{n} lost a mid-sized contract to a competitor."
+  ]
+ },
+ {
+  "id": "H060",
+  "base": "Yorton",
+  "suffix": "Health",
+  "sector": "medical supplies",
+  "biz": "distributes bandages, gloves and hospital supplies",
+  "ticker": "YORH",
+  "price": 160.22,
+  "rel_monthly": [
+   1.21742,
+   1.15291,
+   1.12809,
+   1.04253,
+   1.01567,
+   1.0
+  ],
+  "hi52": 1.0798,
+  "lo52": 0.6615,
+  "day_chg": 0.2,
+  "rev_growth": 24.7,
+  "op_margin": 15.5,
+  "pe": 11.7,
+  "de": 0.23,
+  "div": 0.5,
+  "news_t": [
+   "{n} opened a new regional office.",
+   "{n} reported a one-time charge related to a facility closure.",
+   "{n} signed a multi-year supply agreement with a large customer."
+  ]
+ },
+ {
+  "id": "H061",
+  "base": "Walmont",
+  "suffix": "Retail",
+  "sector": "home-goods retail",
+  "biz": "operates furniture and home-goods stores",
+  "ticker": "WALR",
+  "price": 148.22,
+  "rel_monthly": [
+   0.98664,
+   0.95557,
+   1.05124,
+   0.94512,
+   0.90528,
+   1.0
+  ],
+  "hi52": 1.3102,
+  "lo52": 0.8317,
+  "day_chg": 1.3,
+  "rev_growth": -7.5,
+  "op_margin": 10.0,
+  "pe": 21.8,
+  "de": 1.59,
+  "div": 1.9,
+  "news_t": [
+   "{n} signed a multi-year supply agreement with a large customer.",
+   "{n} opened a new regional office.",
+   "{n} recalled a small batch of products."
+  ]
+ },
+ {
+  "id": "H062",
+  "base": "Iverswick",
+  "suffix": "Brands",
+  "sector": "household products",
+  "biz": "makes cleaning products and paper towels",
+  "ticker": "IVEB",
+  "price": 75.22,
+  "rel_monthly": [
+   1.04257,
+   0.92453,
+   0.9371,
+   1.00734,
+   1.04194,
+   1.0
+  ],
+  "hi52": 1.3358,
+  "lo52": 0.8073,
+  "day_chg": 0.1,
+  "rev_growth": 10.9,
+  "op_margin": 6.3,
+  "pe": 29.9,
+  "de": 0.21,
+  "div": 2.5,
+  "news_t": [
+   "{n} opened a new regional office.",
+   "{n} warned that input costs may pressure margins next year.",
+   "{n} raised its full-year revenue guidance last quarter."
+  ]
+ },
+ {
+  "id": "H063",
+  "base": "Orlworth",
+  "suffix": "Industries",
+  "sector": "industrial equipment",
+  "biz": "manufactures pumps and valves for factories",
+  "ticker": "ORLI",
+  "price": 58.22,
+  "rel_monthly": [
+   1.06124,
+   1.04656,
+   1.04456,
+   1.01247,
+   0.98153,
+   1.0
+  ],
+  "hi52": 1.0846,
+  "lo52": 0.7109,
+  "day_chg": -0.6,
+  "rev_growth": -8.9,
+  "op_margin": 17.2,
+  "pe": 11.2,
+  "de": 1.76,
+  "div": 2.0,
+  "news_t": [
+   "{n} lost a mid-sized contract to a competitor.",
+   "{n} opened a new regional office.",
+   "{n} signed a multi-year supply agreement with a large customer."
+  ]
+ },
+ {
+  "id": "H064",
+  "base": "Lindstead",
+  "suffix": "Industries",
+  "sector": "industrial equipment",
+  "biz": "manufactures pumps and valves for factories",
+  "ticker": "LINI",
+  "price": 92.22,
+  "rel_monthly": [
+   0.91166,
+   0.88533,
+   0.87166,
+   0.96325,
+   0.90898,
+   1.0
+  ],
+  "hi52": 1.0861,
+  "lo52": 0.687,
+  "day_chg": -0.8,
+  "rev_growth": -0.9,
+  "op_margin": 9.1,
+  "pe": 23.9,
+  "de": 0.47,
+  "div": 1.3,
+  "news_t": [
+   "{n} appointed a new independent board member.",
+   "{n} won a contract with a national retailer.",
+   "{n} warned that input costs may pressure margins next year."
+  ]
+ },
+ {
+  "id": "H065",
+  "base": "Casmont",
+  "suffix": "Logistics",
+  "sector": "freight and logistics",
+  "biz": "runs trucking routes and regional warehouses",
+  "ticker": "CASL",
+  "price": 32.22,
+  "rel_monthly": [
+   1.07885,
+   1.11228,
+   1.04709,
+   0.97471,
+   0.99429,
+   1.0
+  ],
+  "hi52": 1.1809,
+  "lo52": 0.7294,
+  "day_chg": 1.0,
+  "rev_growth": 12.1,
+  "op_margin": 16.3,
+  "pe": 22.6,
+  "de": 1.58,
+  "div": 0.5,
+  "news_t": [
+   "{n} won a contract with a national retailer.",
+   "{n} opened a new regional office.",
+   "{n} warned that input costs may pressure margins next year."
+  ]
+ },
+ {
+  "id": "H066",
+  "base": "Rosdale",
+  "suffix": "Energy",
+  "sector": "natural gas utility",
+  "biz": "supplies natural gas to homes in three states",
+  "ticker": "ROSE",
+  "price": 51.22,
+  "rel_monthly": [
+   1.1526,
+   1.04209,
+   1.09346,
+   1.02168,
+   0.97704,
+   1.0
+  ],
+  "hi52": 1.1546,
+  "lo52": 0.7018,
+  "day_chg": -0.8,
+  "rev_growth": -0.7,
+  "op_margin": 4.4,
+  "pe": 21.3,
+  "de": 1.51,
+  "div": 0.7,
+  "news_t": [
+   "{n} appointed a new independent board member.",
+   "{n} won a contract with a national retailer.",
+   "{n} lost a mid-sized contract to a competitor."
+  ]
+ },
+ {
+  "id": "H067",
+  "base": "Cortworth",
+  "suffix": "Logistics",
+  "sector": "freight and logistics",
+  "biz": "runs trucking routes and regional warehouses",
+  "ticker": "CORL",
+  "price": 109.22,
+  "rel_monthly": [
+   0.92027,
+   0.97217,
+   1.01456,
+   1.06191,
+   1.01704,
+   1.0
+  ],
+  "hi52": 1.2493,
+  "lo52": 0.9031,
+  "day_chg": 0.6,
+  "rev_growth": 20.3,
+  "op_margin": 2.5,
+  "pe": 19.0,
+  "de": 0.65,
+  "div": 1.6,
+  "news_t": [
+   "{n} recalled a small batch of products.",
+   "{n} reduced its debt ahead of schedule.",
+   "{n} will present at an industry conference next month."
+  ]
+ },
+ {
+  "id": "H068",
+  "base": "Presford",
+  "suffix": "Industries",
+  "sector": "industrial equipment",
+  "biz": "manufactures pumps and valves for factories",
+  "ticker": "PREI",
+  "price": 44.22,
+  "rel_monthly": [
+   1.08308,
+   1.05403,
+   1.00584,
+   0.95587,
+   0.9965,
+   1.0
+  ],
+  "hi52": 1.0668,
+  "lo52": 0.9303,
+  "day_chg": 0.6,
+  "rev_growth": -1.7,
+  "op_margin": 11.2,
+  "pe": 20.7,
+  "de": 1.54,
+  "div": 0.6,
+  "news_t": [
+   "{n} warned that input costs may pressure margins next year.",
+   "{n} reduced its debt ahead of schedule.",
+   "{n} opened a new regional office."
+  ]
+ },
+ {
+  "id": "H069",
+  "base": "Vernford",
+  "suffix": "Brands",
+  "sector": "household products",
+  "biz": "makes cleaning products and paper towels",
+  "ticker": "VERB",
+  "price": 70.22,
+  "rel_monthly": [
+   1.12054,
+   1.02599,
+   1.05809,
+   0.95342,
+   1.01554,
+   1.0
+  ],
+  "hi52": 1.0788,
+  "lo52": 0.8829,
+  "day_chg": 0.8,
+  "rev_growth": -1.0,
+  "op_margin": 17.0,
+  "pe": 24.6,
+  "de": 0.21,
+  "div": 1.8,
+  "news_t": [
+   "{n} recalled a small batch of products.",
+   "{n} won a contract with a national retailer.",
+   "{n} appointed a new independent board member."
+  ]
+ },
+ {
+  "id": "H070",
+  "base": "Ushvern",
+  "suffix": "Logistics",
+  "sector": "freight and logistics",
+  "biz": "runs trucking routes and regional warehouses",
+  "ticker": "USHL",
+  "price": 104.22,
+  "rel_monthly": [
+   1.12439,
+   1.18144,
+   1.21398,
+   1.0934,
+   0.99717,
+   1.0
+  ],
+  "hi52": 1.2842,
+  "lo52": 0.7988,
+  "day_chg": 0.5,
+  "rev_growth": 22.8,
+  "op_margin": 19.1,
+  "pe": 27.8,
+  "de": 1.38,
+  "div": 2.0,
+  "news_t": [
+   "{n} appointed a new independent board member.",
+   "{n} won a contract with a national retailer.",
+   "{n} lost a mid-sized contract to a competitor."
+  ]
+ },
+ {
+  "id": "H071",
+  "base": "Nesston",
+  "suffix": "Industries",
+  "sector": "industrial equipment",
+  "biz": "manufactures pumps and valves for factories",
+  "ticker": "NESI",
+  "price": 149.22,
+  "rel_monthly": [
+   1.07252,
+   1.1013,
+   1.00791,
+   1.06107,
+   1.10212,
+   1.0
+  ],
+  "hi52": 1.1779,
+  "lo52": 0.7201,
+  "day_chg": -0.9,
+  "rev_growth": 13.7,
+  "op_margin": 17.1,
+  "pe": 29.9,
+  "de": 1.1,
+  "div": 2.5,
+  "news_t": [
+   "{n} opened a new regional office.",
+   "{n} reported a one-time charge related to a facility closure.",
+   "{n} reduced its debt ahead of schedule."
+  ]
+ },
+ {
+  "id": "H072",
+  "base": "Dunton",
+  "suffix": "Materials",
+  "sector": "building materials",
+  "biz": "produces cement, gravel and concrete blocks",
+  "ticker": "DUNM",
+  "price": 145.22,
+  "rel_monthly": [
+   0.6702,
+   0.75573,
+   0.81295,
+   0.88049,
+   0.94966,
+   1.0
+  ],
+  "hi52": 1.1381,
+  "lo52": 0.792,
+  "day_chg": -0.2,
+  "rev_growth": 23.0,
+  "op_margin": 10.0,
+  "pe": 12.4,
+  "de": 1.46,
+  "div": 3.3,
+  "news_t": [
+   "{n} reported a one-time charge related to a facility closure.",
+   "{n} reduced its debt ahead of schedule.",
+   "{n} opened a new regional office."
+  ]
+ },
+ {
+  "id": "H073",
+  "base": "Eldby",
+  "suffix": "Foods",
+  "sector": "packaged foods",
+  "biz": "makes frozen meals and snack products for supermarkets",
+  "ticker": "ELDF",
+  "price": 77.22,
+  "rel_monthly": [
+   1.01657,
+   0.99961,
+   1.0465,
+   1.05139,
+   1.07188,
+   1.0
+  ],
+  "hi52": 1.1462,
+  "lo52": 0.7786,
+  "day_chg": -1.4,
+  "rev_growth": -3.8,
+  "op_margin": 12.8,
+  "pe": 10.8,
+  "de": 0.41,
+  "div": 1.3,
+  "news_t": [
+   "{n} lost a mid-sized contract to a competitor.",
+   "{n} raised its full-year revenue guidance last quarter.",
+   "{n} will present at an industry conference next month."
+  ]
+ },
+ {
+  "id": "H074",
+  "base": "Presby",
+  "suffix": "Health",
+  "sector": "medical supplies",
+  "biz": "distributes bandages, gloves and hospital supplies",
+  "ticker": "PREH",
+  "price": 21.22,
+  "rel_monthly": [
+   1.13738,
+   1.09416,
+   1.07094,
+   0.99922,
+   0.99066,
+   1.0
+  ],
+  "hi52": 1.2835,
+  "lo52": 0.9373,
+  "day_chg": 0.4,
+  "rev_growth": 17.3,
+  "op_margin": 15.0,
+  "pe": 14.4,
+  "de": 0.77,
+  "div": 0.7,
+  "news_t": [
+   "{n} lost a mid-sized contract to a competitor.",
+   "{n} completed a routine refinancing of an existing credit line.",
+   "{n} raised its full-year revenue guidance last quarter."
+  ]
+ },
+ {
+  "id": "H075",
+  "base": "Presvern",
+  "suffix": "Industries",
+  "sector": "industrial equipment",
+  "biz": "manufactures pumps and valves for factories",
+  "ticker": "PREI",
+  "price": 117.22,
+  "rel_monthly": [
+   1.0607,
+   1.07121,
+   1.03041,
+   1.11698,
+   1.08712,
+   1.0
+  ],
+  "hi52": 1.3099,
+  "lo52": 0.705,
+  "day_chg": 0.8,
+  "rev_growth": -9.6,
+  "op_margin": 5.0,
+  "pe": 26.7,
+  "de": 0.5,
+  "div": 0.3,
+  "news_t": [
+   "{n} warned that input costs may pressure margins next year.",
+   "{n} reduced its debt ahead of schedule.",
+   "{n} will present at an industry conference next month."
+  ]
+ },
+ {
+  "id": "H076",
+  "base": "Stanvern",
+  "suffix": "Brands",
+  "sector": "household products",
+  "biz": "makes cleaning products and paper towels",
+  "ticker": "STAB",
+  "price": 144.22,
+  "rel_monthly": [
+   1.08217,
+   0.99067,
+   1.03971,
+   0.97081,
+   0.94709,
+   1.0
+  ],
+  "hi52": 1.0664,
+  "lo52": 0.8631,
+  "day_chg": 0.8,
+  "rev_growth": -5.5,
+  "op_margin": 13.6,
+  "pe": 16.3,
+  "de": 0.24,
+  "div": 1.7,
+  "news_t": [
+   "{n} won a contract with a national retailer.",
+   "{n} will present at an industry conference next month.",
+   "{n} recalled a small batch of products."
+  ]
+ },
+ {
+  "id": "H077",
+  "base": "Torby",
+  "suffix": "Brands",
+  "sector": "household products",
+  "biz": "makes cleaning products and paper towels",
+  "ticker": "TORB",
+  "price": 95.22,
+  "rel_monthly": [
+   0.92565,
+   0.96853,
+   1.02363,
+   1.03092,
+   1.05487,
+   1.0
+  ],
+  "hi52": 1.2059,
+  "lo52": 0.7517,
+  "day_chg": 0.7,
+  "rev_growth": 12.1,
+  "op_margin": 6.7,
+  "pe": 13.7,
+  "de": 1.21,
+  "div": 0.1,
+  "news_t": [
+   "{n} raised its full-year revenue guidance last quarter.",
+   "{n} will present at an industry conference next month.",
+   "{n} lost a mid-sized contract to a competitor."
+  ]
+ },
+ {
+  "id": "H078",
+  "base": "Vernmore",
+  "suffix": "Retail",
+  "sector": "home-goods retail",
+  "biz": "operates furniture and home-goods stores",
+  "ticker": "VERR",
+  "price": 87.22,
+  "rel_monthly": [
+   1.34349,
+   1.20479,
+   1.13655,
+   1.10313,
+   1.09744,
+   1.0
+  ],
+  "hi52": 1.089,
+  "lo52": 0.7727,
+  "day_chg": -1.1,
+  "rev_growth": -5.9,
+  "op_margin": 16.6,
+  "pe": 9.2,
+  "de": 1.22,
+  "div": 0.8,
+  "news_t": [
+   "{n} lost a mid-sized contract to a competitor.",
+   "{n} opened a new regional office.",
+   "{n} reduced its debt ahead of schedule."
+  ]
+ },
+ {
+  "id": "H079",
+  "base": "Dunley",
+  "suffix": "Retail",
+  "sector": "home-goods retail",
+  "biz": "operates furniture and home-goods stores",
+  "ticker": "DUNR",
+  "price": 33.22,
+  "rel_monthly": [
+   1.00881,
+   1.06261,
+   1.06703,
+   1.06293,
+   1.14118,
+   1.0
+  ],
+  "hi52": 1.2188,
+  "lo52": 0.7648,
+  "day_chg": -1.4,
+  "rev_growth": 10.2,
+  "op_margin": 13.9,
+  "pe": 13.7,
+  "de": 0.28,
+  "div": 2.4,
+  "news_t": [
+   "{n} reduced its debt ahead of schedule.",
+   "{n} reported a one-time charge related to a facility closure.",
+   "{n} appointed a new independent board member."
+  ]
+ },
+ {
+  "id": "H080",
+  "base": "Lindby",
+  "suffix": "Industries",
+  "sector": "industrial equipment",
+  "biz": "manufactures pumps and valves for factories",
+  "ticker": "LINI",
+  "price": 103.22,
+  "rel_monthly": [
+   1.16578,
+   1.10562,
+   1.01813,
+   1.02637,
+   0.97181,
+   1.0
+  ],
+  "hi52": 1.3499,
+  "lo52": 0.8955,
+  "day_chg": 1.2,
+  "rev_growth": -4.0,
+  "op_margin": 4.8,
+  "pe": 25.8,
+  "de": 0.11,
+  "div": 3.6,
+  "news_t": [
+   "{n} signed a multi-year supply agreement with a large customer.",
+   "{n} opened a new regional office.",
+   "{n} lost a mid-sized contract to a competitor."
+  ]
+ },
+ {
+  "id": "H081",
+  "base": "Dunford",
+  "suffix": "Materials",
+  "sector": "building materials",
+  "biz": "produces cement, gravel and concrete blocks",
+  "ticker": "DUNM",
+  "price": 159.22,
+  "rel_monthly": [
+   1.17863,
+   1.11749,
+   1.11632,
+   1.07981,
+   1.08245,
+   1.0
+  ],
+  "hi52": 1.1143,
+  "lo52": 0.8523,
+  "day_chg": -1.0,
+  "rev_growth": 22.7,
+  "op_margin": 16.9,
+  "pe": 26.8,
+  "de": 1.96,
+  "div": 3.0,
+  "news_t": [
+   "{n} reported a one-time charge related to a facility closure.",
+   "{n} reduced its debt ahead of schedule.",
+   "{n} opened a new regional office."
+  ]
+ },
+ {
+  "id": "H082",
+  "base": "Kestvern",
+  "suffix": "Foods",
+  "sector": "packaged foods",
+  "biz": "makes frozen meals and snack products for supermarkets",
+  "ticker": "KESF",
+  "price": 174.22,
+  "rel_monthly": [
+   1.23783,
+   1.25661,
+   1.16026,
+   1.09494,
+   1.09442,
+   1.0
+  ],
+  "hi52": 1.1747,
+  "lo52": 0.8324,
+  "day_chg": -1.3,
+  "rev_growth": -4.5,
+  "op_margin": 5.3,
+  "pe": 24.4,
+  "de": 0.44,
+  "div": 2.4,
+  "news_t": [
+   "{n} reduced its debt ahead of schedule.",
+   "{n} appointed a new independent board member.",
+   "{n} reported a one-time charge related to a facility closure."
+  ]
+ },
+ {
+  "id": "H083",
+  "base": "Halmore",
+  "suffix": "Health",
+  "sector": "medical supplies",
+  "biz": "distributes bandages, gloves and hospital supplies",
+  "ticker": "HALH",
+  "price": 155.22,
+  "rel_monthly": [
+   0.88582,
+   0.95076,
+   0.92972,
+   0.90269,
+   0.97429,
+   1.0
+  ],
+  "hi52": 1.3007,
+  "lo52": 0.869,
+  "day_chg": -1.0,
+  "rev_growth": 15.7,
+  "op_margin": 7.1,
+  "pe": 12.3,
+  "de": 1.55,
+  "div": 0.2,
+  "news_t": [
+   "{n} will present at an industry conference next month.",
+   "{n} reported a one-time charge related to a facility closure.",
+   "{n} raised its full-year revenue guidance last quarter."
+  ]
+ },
+ {
+  "id": "H084",
+  "base": "Alddale",
+  "suffix": "Retail",
+  "sector": "home-goods retail",
+  "biz": "operates furniture and home-goods stores",
+  "ticker": "ALDR",
+  "price": 158.22,
+  "rel_monthly": [
+   1.18184,
+   1.20386,
+   1.13101,
+   1.10651,
+   1.07393,
+   1.0
+  ],
+  "hi52": 1.1384,
+  "lo52": 0.8485,
+  "day_chg": 1.3,
+  "rev_growth": 6.2,
+  "op_margin": 12.4,
+  "pe": 9.1,
+  "de": 1.58,
+  "div": 1.8,
+  "news_t": [
+   "{n} completed a routine refinancing of an existing credit line.",
+   "{n} signed a multi-year supply agreement with a large customer.",
+   "{n} lost a mid-sized contract to a competitor."
+  ]
+ },
+ {
+  "id": "H085",
+  "base": "Garmont",
+  "suffix": "Brands",
+  "sector": "household products",
+  "biz": "makes cleaning products and paper towels",
+  "ticker": "GARB",
+  "price": 40.22,
+  "rel_monthly": [
+   1.01979,
+   1.10717,
+   1.08548,
+   1.06451,
+   1.02237,
+   1.0
+  ],
+  "hi52": 1.1149,
+  "lo52": 0.7629,
+  "day_chg": -0.0,
+  "rev_growth": 22.2,
+  "op_margin": 14.6,
+  "pe": 20.7,
+  "de": 1.81,
+  "div": 2.3,
+  "news_t": [
+   "{n} signed a multi-year supply agreement with a large customer.",
+   "{n} lost a mid-sized contract to a competitor.",
+   "{n} opened a new regional office."
+  ]
+ },
+ {
+  "id": "H086",
+  "base": "Kestby",
+  "suffix": "Health",
+  "sector": "medical supplies",
+  "biz": "distributes bandages, gloves and hospital supplies",
+  "ticker": "KESH",
+  "price": 130.22,
+  "rel_monthly": [
+   0.93358,
+   0.97345,
+   0.96614,
+   0.9746,
+   0.99143,
+   1.0
+  ],
+  "hi52": 1.1876,
+  "lo52": 0.7145,
+  "day_chg": 0.1,
+  "rev_growth": -7.8,
+  "op_margin": 16.5,
+  "pe": 28.7,
+  "de": 0.64,
+  "div": 2.7,
+  "news_t": [
+   "{n} won a contract with a national retailer.",
+   "{n} warned that input costs may pressure margins next year.",
+   "{n} appointed a new independent board member."
+  ]
+ },
+ {
+  "id": "H087",
+  "base": "Iversvern",
+  "suffix": "Foods",
+  "sector": "packaged foods",
+  "biz": "makes frozen meals and snack products for supermarkets",
+  "ticker": "IVEF",
+  "price": 93.22,
+  "rel_monthly": [
+   0.97381,
+   0.99125,
+   0.96794,
+   1.01954,
+   0.96693,
+   1.0
+  ],
+  "hi52": 1.2927,
+  "lo52": 0.8774,
+  "day_chg": 0.3,
+  "rev_growth": 7.5,
+  "op_margin": 11.6,
+  "pe": 26.8,
+  "de": 0.36,
+  "div": 1.0,
+  "news_t": [
+   "{n} lost a mid-sized contract to a competitor.",
+   "{n} won a contract with a national retailer.",
+   "{n} appointed a new independent board member."
+  ]
+ },
+ {
+  "id": "H088",
+  "base": "Iversworth",
+  "suffix": "Foods",
+  "sector": "packaged foods",
+  "biz": "makes frozen meals and snack products for supermarkets",
+  "ticker": "IVEF",
+  "price": 48.22,
+  "rel_monthly": [
+   0.92564,
+   0.95702,
+   0.99072,
+   0.96575,
+   0.93305,
+   1.0
+  ],
+  "hi52": 1.2806,
+  "lo52": 0.6855,
+  "day_chg": -1.2,
+  "rev_growth": 3.7,
+  "op_margin": 18.4,
+  "pe": 24.2,
+  "de": 1.27,
+  "div": 0.7,
+  "news_t": [
+   "{n} won a contract with a national retailer.",
+   "{n} recalled a small batch of products.",
+   "{n} will present at an industry conference next month."
+  ]
+ },
+ {
+  "id": "H089",
+  "base": "Presworth",
+  "suffix": "Industries",
+  "sector": "industrial equipment",
+  "biz": "manufactures pumps and valves for factories",
+  "ticker": "PREI",
+  "price": 160.22,
+  "rel_monthly": [
+   1.12997,
+   1.06386,
+   1.10067,
+   1.08763,
+   1.10029,
+   1.0
+  ],
+  "hi52": 1.3415,
+  "lo52": 0.8594,
+  "day_chg": -0.4,
+  "rev_growth": -8.4,
+  "op_margin": 4.5,
+  "pe": 21.1,
+  "de": 1.82,
+  "div": 1.4,
+  "news_t": [
+   "{n} warned that input costs may pressure margins next year.",
+   "{n} reduced its debt ahead of schedule.",
+   "{n} appointed a new independent board member."
+  ]
+ },
+ {
+  "id": "H090",
+  "base": "Eldley",
+  "suffix": "Energy",
+  "sector": "natural gas utility",
+  "biz": "supplies natural gas to homes in three states",
+  "ticker": "ELDE",
+  "price": 26.22,
+  "rel_monthly": [
+   0.81017,
+   0.79845,
+   0.82467,
+   0.88092,
+   0.9469,
+   1.0
+  ],
+  "hi52": 1.0577,
+  "lo52": 0.6619,
+  "day_chg": 0.9,
+  "rev_growth": 16.2,
+  "op_margin": 16.9,
+  "pe": 9.5,
+  "de": 0.47,
+  "div": 2.4,
+  "news_t": [
+   "{n} won a contract with a national retailer.",
+   "{n} opened a new regional office.",
+   "{n} reported a one-time charge related to a facility closure."
+  ]
+ },
+ {
+  "id": "H091",
+  "base": "Nessworth",
+  "suffix": "Foods",
+  "sector": "packaged foods",
+  "biz": "makes frozen meals and snack products for supermarkets",
+  "ticker": "NESF",
+  "price": 143.22,
+  "rel_monthly": [
+   0.83916,
+   0.87782,
+   0.94221,
+   0.92665,
+   0.92776,
+   1.0
+  ],
+  "hi52": 1.3277,
+  "lo52": 0.8618,
+  "day_chg": -1.0,
+  "rev_growth": 6.4,
+  "op_margin": 8.9,
+  "pe": 8.2,
+  "de": 0.62,
+  "div": 0.1,
+  "news_t": [
+   "{n} will present at an industry conference next month.",
+   "{n} reported a one-time charge related to a facility closure.",
+   "{n} signed a multi-year supply agreement with a large customer."
+  ]
+ },
+ {
+  "id": "H092",
+  "base": "Halwick",
+  "suffix": "Logistics",
+  "sector": "freight and logistics",
+  "biz": "runs trucking routes and regional warehouses",
+  "ticker": "HALL",
+  "price": 123.22,
+  "rel_monthly": [
+   1.05203,
+   0.99652,
+   0.99245,
+   0.96022,
+   0.99786,
+   1.0
+  ],
+  "hi52": 1.0618,
+  "lo52": 0.8724,
+  "day_chg": 0.1,
+  "rev_growth": 24.9,
+  "op_margin": 5.0,
+  "pe": 18.2,
+  "de": 1.8,
+  "div": 0.7,
+  "news_t": [
+   "{n} warned that input costs may pressure margins next year.",
+   "{n} raised its full-year revenue guidance last quarter.",
+   "{n} appointed a new independent board member."
+  ]
+ },
+ {
+  "id": "H093",
+  "base": "Cortstead",
+  "suffix": "Energy",
+  "sector": "natural gas utility",
+  "biz": "supplies natural gas to homes in three states",
+  "ticker": "CORE",
+  "price": 112.22,
+  "rel_monthly": [
+   0.98615,
+   0.97865,
+   1.00144,
+   1.02886,
+   0.93672,
+   1.0
+  ],
+  "hi52": 1.2432,
+  "lo52": 0.9269,
+  "day_chg": 1.0,
+  "rev_growth": 14.5,
+  "op_margin": 8.9,
+  "pe": 9.7,
+  "de": 1.57,
+  "div": 0.9,
+  "news_t": [
+   "{n} warned that input costs may pressure margins next year.",
+   "{n} signed a multi-year supply agreement with a large customer.",
+   "{n} will present at an industry conference next month."
+  ]
+ },
+ {
+  "id": "H094",
+  "base": "Stanley",
+  "suffix": "Energy",
+  "sector": "natural gas utility",
+  "biz": "supplies natural gas to homes in three states",
+  "ticker": "STAE",
+  "price": 123.22,
+  "rel_monthly": [
+   0.90546,
+   0.95202,
+   0.86621,
+   0.9256,
+   0.96286,
+   1.0
+  ],
+  "hi52": 1.2181,
+  "lo52": 0.6835,
+  "day_chg": 0.2,
+  "rev_growth": -1.7,
+  "op_margin": 5.4,
+  "pe": 23.5,
+  "de": 1.19,
+  "div": 0.3,
+  "news_t": [
+   "{n} recalled a small batch of products.",
+   "{n} won a contract with a national retailer.",
+   "{n} appointed a new independent board member."
+  ]
+ },
+ {
+  "id": "H095",
+  "base": "Jormore",
+  "suffix": "Retail",
+  "sector": "home-goods retail",
+  "biz": "operates furniture and home-goods stores",
+  "ticker": "JORR",
+  "price": 15.22,
+  "rel_monthly": [
+   0.93852,
+   0.89491,
+   0.91155,
+   0.9137,
+   0.98692,
+   1.0
+  ],
+  "hi52": 1.0614,
+  "lo52": 0.731,
+  "day_chg": -0.2,
+  "rev_growth": 8.6,
+  "op_margin": 10.4,
+  "pe": 28.0,
+  "de": 1.37,
+  "div": 1.8,
+  "news_t": [
+   "{n} opened a new regional office.",
+   "{n} won a contract with a national retailer.",
+   "{n} warned that input costs may pressure margins next year."
+  ]
+ },
+ {
+  "id": "H096",
+  "base": "Linddale",
+  "suffix": "Industries",
+  "sector": "industrial equipment",
+  "biz": "manufactures pumps and valves for factories",
+  "ticker": "LINI",
+  "price": 24.22,
+  "rel_monthly": [
+   1.08064,
+   1.01944,
+   1.11502,
+   0.98713,
+   0.97986,
+   1.0
+  ],
+  "hi52": 1.2512,
+  "lo52": 0.9173,
+  "day_chg": 0.6,
+  "rev_growth": -1.4,
+  "op_margin": 11.0,
+  "pe": 22.9,
+  "de": 0.77,
+  "div": 1.4,
+  "news_t": [
+   "{n} lost a mid-sized contract to a competitor.",
+   "{n} opened a new regional office.",
+   "{n} won a contract with a national retailer."
+  ]
+ },
+ {
+  "id": "H097",
+  "base": "Ushford",
+  "suffix": "Logistics",
+  "sector": "freight and logistics",
+  "biz": "runs trucking routes and regional warehouses",
+  "ticker": "USHL",
+  "price": 15.22,
+  "rel_monthly": [
+   1.08744,
+   1.06687,
+   0.97647,
+   1.00487,
+   0.99726,
+   1.0
+  ],
+  "hi52": 1.1795,
+  "lo52": 0.9179,
+  "day_chg": -0.2,
+  "rev_growth": 14.2,
+  "op_margin": 2.1,
+  "pe": 15.5,
+  "de": 1.87,
+  "div": 3.6,
+  "news_t": [
+   "{n} appointed a new independent board member.",
+   "{n} recalled a small batch of products.",
+   "{n} won a contract with a national retailer."
+  ]
+ },
+ {
+  "id": "H098",
+  "base": "Eldworth",
+  "suffix": "Retail",
+  "sector": "home-goods retail",
+  "biz": "operates furniture and home-goods stores",
+  "ticker": "ELDR",
+  "price": 177.22,
+  "rel_monthly": [
+   1.0321,
+   1.04995,
+   1.07115,
+   1.08935,
+   1.05362,
+   1.0
+  ],
+  "hi52": 1.3046,
+  "lo52": 0.7018,
+  "day_chg": -1.0,
+  "rev_growth": 15.6,
+  "op_margin": 15.2,
+  "pe": 13.9,
+  "de": 1.67,
+  "div": 0.2,
+  "news_t": [
+   "{n} appointed a new independent board member.",
+   "{n} recalled a small batch of products.",
+   "{n} raised its full-year revenue guidance last quarter."
+  ]
+ },
+ {
+  "id": "H099",
+  "base": "Keststead",
+  "suffix": "Logistics",
+  "sector": "freight and logistics",
+  "biz": "runs trucking routes and regional warehouses",
+  "ticker": "KESL",
+  "price": 156.22,
+  "rel_monthly": [
+   1.08758,
+   1.16616,
+   1.1361,
+   1.11566,
+   0.95337,
+   1.0
+  ],
+  "hi52": 1.1663,
+  "lo52": 0.9028,
+  "day_chg": -0.5,
+  "rev_growth": -9.0,
+  "op_margin": 18.4,
+  "pe": 11.1,
+  "de": 0.1,
+  "div": 3.8,
+  "news_t": [
+   "{n} lost a mid-sized contract to a competitor.",
+   "{n} won a contract with a national retailer.",
+   "{n} completed a routine refinancing of an existing credit line."
+  ]
+ },
+ {
+  "id": "H100",
+  "base": "Jorfield",
+  "suffix": "Energy",
+  "sector": "natural gas utility",
+  "biz": "supplies natural gas to homes in three states",
+  "ticker": "JORE",
+  "price": 133.22,
+  "rel_monthly": [
+   1.14583,
+   1.12139,
+   1.05879,
+   1.07576,
+   0.95655,
+   1.0
+  ],
+  "hi52": 1.1321,
+  "lo52": 0.8078,
+  "day_chg": 1.1,
+  "rev_growth": 0.8,
+  "op_margin": 7.8,
+  "pe": 21.7,
+  "de": 1.09,
+  "div": 0.6,
+  "news_t": [
+   "{n} recalled a small batch of products.",
+   "{n} raised its full-year revenue guidance last quarter.",
+   "{n} opened a new regional office."
+  ]
+ },
+ {
+  "id": "H101",
+  "base": "Jorton",
+  "suffix": "Logistics",
+  "sector": "freight and logistics",
+  "biz": "runs trucking routes and regional warehouses",
+  "ticker": "JORL",
+  "price": 176.22,
+  "rel_monthly": [
+   1.05413,
+   1.08759,
+   1.09892,
+   1.09342,
+   0.9869,
+   1.0
+  ],
+  "hi52": 1.3406,
+  "lo52": 0.8204,
+  "day_chg": -1.2,
+  "rev_growth": 1.7,
+  "op_margin": 6.7,
+  "pe": 12.9,
+  "de": 1.78,
+  "div": 2.2,
+  "news_t": [
+   "{n} reported a one-time charge related to a facility closure.",
+   "{n} reduced its debt ahead of schedule.",
+   "{n} opened a new regional office."
+  ]
+ },
+ {
+  "id": "H102",
+  "base": "Baystead",
+  "suffix": "Retail",
+  "sector": "home-goods retail",
+  "biz": "operates furniture and home-goods stores",
+  "ticker": "BAYR",
+  "price": 118.22,
+  "rel_monthly": [
+   1.30504,
+   1.07801,
+   0.9693,
+   0.94289,
+   0.9736,
+   1.0
+  ],
+  "hi52": 1.1788,
+  "lo52": 0.744,
+  "day_chg": -0.1,
+  "rev_growth": 24.9,
+  "op_margin": 9.5,
+  "pe": 28.2,
+  "de": 0.14,
+  "div": 1.5,
+  "news_t": [
+   "{n} appointed a new independent board member.",
+   "{n} raised its full-year revenue guidance last quarter.",
+   "{n} reported a one-time charge related to a facility closure."
+  ]
+ },
+ {
+  "id": "H103",
+  "base": "Casley",
+  "suffix": "Brands",
+  "sector": "household products",
+  "biz": "makes cleaning products and paper towels",
+  "ticker": "CASB",
+  "price": 133.22,
+  "rel_monthly": [
+   1.05667,
+   1.02542,
+   1.03806,
+   0.97695,
+   0.95148,
+   1.0
+  ],
+  "hi52": 1.1393,
+  "lo52": 0.9419,
+  "day_chg": -0.4,
+  "rev_growth": 2.3,
+  "op_margin": 7.8,
+  "pe": 12.1,
+  "de": 0.7,
+  "div": 3.3,
+  "news_t": [
+   "{n} completed a routine refinancing of an existing credit line.",
+   "{n} raised its full-year revenue guidance last quarter.",
+   "{n} recalled a small batch of products."
+  ]
+ },
+ {
+  "id": "H104",
+  "base": "Quarton",
+  "suffix": "Retail",
+  "sector": "home-goods retail",
+  "biz": "operates furniture and home-goods stores",
+  "ticker": "QUAR",
+  "price": 166.22,
+  "rel_monthly": [
+   1.06421,
+   1.06507,
+   1.0265,
+   0.97689,
+   1.00474,
+   1.0
+  ],
+  "hi52": 1.2897,
+  "lo52": 0.686,
+  "day_chg": -1.1,
+  "rev_growth": 17.5,
+  "op_margin": 18.8,
+  "pe": 16.7,
+  "de": 0.58,
+  "div": 1.2,
+  "news_t": [
+   "{n} reported a one-time charge related to a facility closure.",
+   "{n} will present at an industry conference next month.",
+   "{n} raised its full-year revenue guidance last quarter."
+  ]
+ },
+ {
+  "id": "H105",
+  "base": "Orlton",
+  "suffix": "Foods",
+  "sector": "packaged foods",
+  "biz": "makes frozen meals and snack products for supermarkets",
+  "ticker": "ORLF",
+  "price": 154.22,
+  "rel_monthly": [
+   1.13614,
+   1.11747,
+   1.03058,
+   1.0789,
+   1.02558,
+   1.0
+  ],
+  "hi52": 1.3256,
+  "lo52": 0.9448,
+  "day_chg": -1.1,
+  "rev_growth": 22.8,
+  "op_margin": 4.8,
+  "pe": 25.1,
+  "de": 0.6,
+  "div": 2.9,
+  "news_t": [
+   "{n} reduced its debt ahead of schedule.",
+   "{n} recalled a small batch of products.",
+   "{n} opened a new regional office."
+  ]
+ },
+ {
+  "id": "H106",
+  "base": "Torfield",
+  "suffix": "Retail",
+  "sector": "home-goods retail",
+  "biz": "operates furniture and home-goods stores",
+  "ticker": "TORR",
+  "price": 37.22,
+  "rel_monthly": [
+   0.93682,
+   0.94949,
+   0.94605,
+   0.94026,
+   0.99811,
+   1.0
+  ],
+  "hi52": 1.0944,
+  "lo52": 0.6896,
+  "day_chg": 1.1,
+  "rev_growth": -3.4,
+  "op_margin": 7.0,
+  "pe": 24.8,
+  "de": 1.78,
+  "div": 0.3,
+  "news_t": [
+   "{n} signed a multi-year supply agreement with a large customer.",
+   "{n} warned that input costs may pressure margins next year.",
+   "{n} appointed a new independent board member."
+  ]
+ },
+ {
+  "id": "H107",
+  "base": "Aldby",
+  "suffix": "Brands",
+  "sector": "household products",
+  "biz": "makes cleaning products and paper towels",
+  "ticker": "ALDB",
+  "price": 101.22,
+  "rel_monthly": [
+   0.97171,
+   0.94114,
+   0.90581,
+   0.96191,
+   0.96261,
+   1.0
+  ],
+  "hi52": 1.2264,
+  "lo52": 0.875,
+  "day_chg": 1.0,
+  "rev_growth": 18.7,
+  "op_margin": 15.6,
+  "pe": 10.7,
+  "de": 1.49,
+  "div": 1.0,
+  "news_t": [
+   "{n} won a contract with a national retailer.",
+   "{n} will present at an industry conference next month.",
+   "{n} warned that input costs may pressure margins next year."
+  ]
+ },
+ {
+  "id": "H108",
+  "base": "Tordale",
+  "suffix": "Retail",
+  "sector": "home-goods retail",
+  "biz": "operates furniture and home-goods stores",
+  "ticker": "TORR",
+  "price": 73.22,
+  "rel_monthly": [
+   0.78717,
+   0.83299,
+   0.91381,
+   0.95334,
+   0.95041,
+   1.0
+  ],
+  "hi52": 1.1728,
+  "lo52": 0.7212,
+  "day_chg": 1.1,
+  "rev_growth": 21.2,
+  "op_margin": 16.8,
+  "pe": 28.6,
+  "de": 0.96,
+  "div": 1.2,
+  "news_t": [
+   "{n} reduced its debt ahead of schedule.",
+   "{n} recalled a small batch of products.",
+   "{n} completed a routine refinancing of an existing credit line."
+  ]
+ },
+ {
+  "id": "H109",
+  "base": "Roswick",
+  "suffix": "Retail",
+  "sector": "home-goods retail",
+  "biz": "operates furniture and home-goods stores",
+  "ticker": "ROSR",
+  "price": 145.22,
+  "rel_monthly": [
+   1.0827,
+   1.14026,
+   1.15035,
+   1.09834,
+   1.07371,
+   1.0
+  ],
+  "hi52": 1.3372,
+  "lo52": 0.7384,
+  "day_chg": 0.7,
+  "rev_growth": -8.2,
+  "op_margin": 5.2,
+  "pe": 20.1,
+  "de": 1.59,
+  "div": 0.1,
+  "news_t": [
+   "{n} raised its full-year revenue guidance last quarter.",
+   "{n} lost a mid-sized contract to a competitor.",
+   "{n} will present at an industry conference next month."
+  ]
+ },
+ {
+  "id": "H110",
+  "base": "Lindmont",
+  "suffix": "Health",
+  "sector": "medical supplies",
+  "biz": "distributes bandages, gloves and hospital supplies",
+  "ticker": "LINH",
+  "price": 144.22,
+  "rel_monthly": [
+   1.13345,
+   1.12528,
+   1.08632,
+   1.07,
+   0.94592,
+   1.0
+  ],
+  "hi52": 1.302,
+  "lo52": 0.9498,
+  "day_chg": -0.9,
+  "rev_growth": 18.1,
+  "op_margin": 17.9,
+  "pe": 17.3,
+  "de": 0.92,
+  "div": 2.8,
+  "news_t": [
+   "{n} won a contract with a national retailer.",
+   "{n} opened a new regional office.",
+   "{n} warned that input costs may pressure margins next year."
+  ]
+ },
+ {
+  "id": "H111",
+  "base": "Yormore",
+  "suffix": "Retail",
+  "sector": "home-goods retail",
+  "biz": "operates furniture and home-goods stores",
+  "ticker": "YORR",
+  "price": 54.22,
+  "rel_monthly": [
+   1.05451,
+   1.08373,
+   1.11207,
+   1.10412,
+   1.10663,
+   1.0
+  ],
+  "hi52": 1.2698,
+  "lo52": 0.9076,
+  "day_chg": -0.2,
+  "rev_growth": -8.1,
+  "op_margin": 5.8,
+  "pe": 14.2,
+  "de": 1.25,
+  "div": 3.6,
+  "news_t": [
+   "{n} will present at an industry conference next month.",
+   "{n} reduced its debt ahead of schedule.",
+   "{n} recalled a small batch of products."
+  ]
+ },
+ {
+  "id": "H112",
+  "base": "Kestmore",
+  "suffix": "Health",
+  "sector": "medical supplies",
+  "biz": "distributes bandages, gloves and hospital supplies",
+  "ticker": "KESH",
+  "price": 172.22,
+  "rel_monthly": [
+   0.88412,
+   0.95765,
+   0.90495,
+   0.93381,
+   0.97326,
+   1.0
+  ],
+  "hi52": 1.2117,
+  "lo52": 0.897,
+  "day_chg": 0.9,
+  "rev_growth": -2.5,
+  "op_margin": 14.7,
+  "pe": 14.0,
+  "de": 1.76,
+  "div": 1.5,
+  "news_t": [
+   "{n} recalled a small batch of products.",
+   "{n} won a contract with a national retailer.",
+   "{n} appointed a new independent board member."
+  ]
+ },
+ {
+  "id": "H113",
+  "base": "Everley",
+  "suffix": "Retail",
+  "sector": "home-goods retail",
+  "biz": "operates furniture and home-goods stores",
+  "ticker": "EVER",
+  "price": 134.22,
+  "rel_monthly": [
+   1.06893,
+   1.00034,
+   0.95698,
+   1.00967,
+   0.97715,
+   1.0
+  ],
+  "hi52": 1.3049,
+  "lo52": 0.6569,
+  "day_chg": -1.1,
+  "rev_growth": 18.9,
+  "op_margin": 9.1,
+  "pe": 23.7,
+  "de": 1.63,
+  "div": 0.4,
+  "news_t": [
+   "{n} won a contract with a national retailer.",
+   "{n} appointed a new independent board member.",
+   "{n} recalled a small batch of products."
+  ]
+ },
+ {
+  "id": "H114",
+  "base": "Eldmore",
+  "suffix": "Retail",
+  "sector": "home-goods retail",
+  "biz": "operates furniture and home-goods stores",
+  "ticker": "ELDR",
+  "price": 135.22,
+  "rel_monthly": [
+   0.82634,
+   0.82492,
+   0.88309,
+   0.92736,
+   0.92288,
+   1.0
+  ],
+  "hi52": 1.2429,
+  "lo52": 0.7137,
+  "day_chg": -1.5,
+  "rev_growth": -6.7,
+  "op_margin": 9.2,
+  "pe": 17.0,
+  "de": 1.03,
+  "div": 2.4,
+  "news_t": [
+   "{n} recalled a small batch of products.",
+   "{n} raised its full-year revenue guidance last quarter.",
+   "{n} appointed a new independent board member."
+  ]
+ },
+ {
+  "id": "H115",
+  "base": "Jorworth",
+  "suffix": "Health",
+  "sector": "medical supplies",
+  "biz": "distributes bandages, gloves and hospital supplies",
+  "ticker": "JORH",
+  "price": 128.22,
+  "rel_monthly": [
+   0.96028,
+   1.01307,
+   1.07635,
+   1.11301,
+   1.05194,
+   1.0
+  ],
+  "hi52": 1.256,
+  "lo52": 0.8008,
+  "day_chg": 0.8,
+  "rev_growth": -0.6,
+  "op_margin": 17.6,
+  "pe": 20.2,
+  "de": 1.73,
+  "div": 2.0,
+  "news_t": [
+   "{n} recalled a small batch of products.",
+   "{n} raised its full-year revenue guidance last quarter.",
+   "{n} will present at an industry conference next month."
+  ]
+ },
+ {
+  "id": "H116",
+  "base": "Brenwick",
+  "suffix": "Health",
+  "sector": "medical supplies",
+  "biz": "distributes bandages, gloves and hospital supplies",
+  "ticker": "BREH",
+  "price": 71.22,
+  "rel_monthly": [
+   1.15412,
+   1.21136,
+   1.21596,
+   1.25965,
+   1.15414,
+   1.0
+  ],
+  "hi52": 1.3216,
+  "lo52": 0.7532,
+  "day_chg": -0.6,
+  "rev_growth": 0.3,
+  "op_margin": 19.8,
+  "pe": 9.7,
+  "de": 1.39,
+  "div": 1.8,
+  "news_t": [
+   "{n} recalled a small batch of products.",
+   "{n} won a contract with a national retailer.",
+   "{n} will present at an industry conference next month."
+  ]
+ },
+ {
+  "id": "H117",
+  "base": "Lindworth",
+  "suffix": "Logistics",
+  "sector": "freight and logistics",
+  "biz": "runs trucking routes and regional warehouses",
+  "ticker": "LINL",
+  "price": 31.22,
+  "rel_monthly": [
+   1.19797,
+   1.16282,
+   1.08243,
+   0.99037,
+   1.0388,
+   1.0
+  ],
+  "hi52": 1.0936,
+  "lo52": 0.6722,
+  "day_chg": 0.1,
+  "rev_growth": -3.0,
+  "op_margin": 10.7,
+  "pe": 23.9,
+  "de": 0.26,
+  "div": 1.8,
+  "news_t": [
+   "{n} will present at an industry conference next month.",
+   "{n} reduced its debt ahead of schedule.",
+   "{n} reported a one-time charge related to a facility closure."
+  ]
+ },
+ {
+  "id": "H118",
+  "base": "Halmont",
+  "suffix": "Energy",
+  "sector": "natural gas utility",
+  "biz": "supplies natural gas to homes in three states",
+  "ticker": "HALE",
+  "price": 82.22,
+  "rel_monthly": [
+   0.92059,
+   0.94547,
+   1.02589,
+   1.01906,
+   1.01754,
+   1.0
+  ],
+  "hi52": 1.057,
+  "lo52": 0.9148,
+  "day_chg": 0.2,
+  "rev_growth": 6.1,
+  "op_margin": 15.3,
+  "pe": 19.8,
+  "de": 1.33,
+  "div": 0.8,
+  "news_t": [
+   "{n} completed a routine refinancing of an existing credit line.",
+   "{n} reported a one-time charge related to a facility closure.",
+   "{n} raised its full-year revenue guidance last quarter."
+  ]
+ },
+ {
+  "id": "H119",
+  "base": "Lindmore",
+  "suffix": "Materials",
+  "sector": "building materials",
+  "biz": "produces cement, gravel and concrete blocks",
+  "ticker": "LINM",
+  "price": 98.22,
+  "rel_monthly": [
+   1.03922,
+   0.9309,
+   0.88338,
+   0.92974,
+   1.03098,
+   1.0
+  ],
+  "hi52": 1.1269,
+  "lo52": 0.7936,
+  "day_chg": 0.0,
+  "rev_growth": 9.1,
+  "op_margin": 6.3,
+  "pe": 13.5,
+  "de": 1.42,
+  "div": 2.3,
+  "news_t": [
+   "{n} reduced its debt ahead of schedule.",
+   "{n} recalled a small batch of products.",
+   "{n} opened a new regional office."
+  ]
+ },
+ {
+  "id": "H120",
+  "base": "Casford",
+  "suffix": "Retail",
+  "sector": "home-goods retail",
+  "biz": "operates furniture and home-goods stores",
+  "ticker": "CASR",
+  "price": 27.22,
+  "rel_monthly": [
+   0.97795,
+   0.97865,
+   0.96346,
+   0.97811,
+   0.93911,
+   1.0
+  ],
+  "hi52": 1.2057,
+  "lo52": 0.6663,
+  "day_chg": 0.9,
+  "rev_growth": -1.2,
+  "op_margin": 19.9,
+  "pe": 25.3,
+  "de": 1.16,
+  "div": 0.4,
+  "news_t": [
+   "{n} lost a mid-sized contract to a competitor.",
+   "{n} completed a routine refinancing of an existing credit line.",
+   "{n} signed a multi-year supply agreement with a large customer."
+  ]
+ },
+ {
+  "id": "H121",
+  "base": "Torstead",
+  "suffix": "Health",
+  "sector": "medical supplies",
+  "biz": "distributes bandages, gloves and hospital supplies",
+  "ticker": "TORH",
+  "price": 124.22,
+  "rel_monthly": [
+   0.78627,
+   0.77051,
+   0.79424,
+   0.84737,
+   0.90554,
+   1.0
+  ],
+  "hi52": 1.1059,
+  "lo52": 0.7059,
+  "day_chg": 1.3,
+  "rev_growth": -0.7,
+  "op_margin": 7.2,
+  "pe": 10.2,
+  "de": 1.31,
+  "div": 1.6,
+  "news_t": [
+   "{n} lost a mid-sized contract to a competitor.",
+   "{n} raised its full-year revenue guidance last quarter.",
+   "{n} opened a new regional office."
+  ]
+ },
+ {
+  "id": "H122",
+  "base": "Bayford",
+  "suffix": "Health",
+  "sector": "medical supplies",
+  "biz": "distributes bandages, gloves and hospital supplies",
+  "ticker": "BAYH",
+  "price": 131.22,
+  "rel_monthly": [
+   0.98775,
+   0.98382,
+   0.97828,
+   0.97568,
+   1.01524,
+   1.0
+  ],
+  "hi52": 1.1429,
+  "lo52": 0.9179,
+  "day_chg": 0.2,
+  "rev_growth": 2.5,
+  "op_margin": 3.7,
+  "pe": 24.3,
+  "de": 0.6,
+  "div": 1.5,
+  "news_t": [
+   "{n} completed a routine refinancing of an existing credit line.",
+   "{n} lost a mid-sized contract to a competitor.",
+   "{n} raised its full-year revenue guidance last quarter."
+  ]
+ },
+ {
+  "id": "H123",
+  "base": "Vernworth",
+  "suffix": "Industries",
+  "sector": "industrial equipment",
+  "biz": "manufactures pumps and valves for factories",
+  "ticker": "VERI",
+  "price": 116.22,
+  "rel_monthly": [
+   1.10494,
+   1.0081,
+   1.08302,
+   1.0995,
+   1.01177,
+   1.0
+  ],
+  "hi52": 1.2864,
+  "lo52": 0.675,
+  "day_chg": 0.0,
+  "rev_growth": 20.1,
+  "op_margin": 12.5,
+  "pe": 24.8,
+  "de": 0.23,
+  "div": 0.3,
+  "news_t": [
+   "{n} won a contract with a national retailer.",
+   "{n} completed a routine refinancing of an existing credit line.",
+   "{n} lost a mid-sized contract to a competitor."
+  ]
+ },
+ {
+  "id": "H124",
+  "base": "Yorvern",
+  "suffix": "Foods",
+  "sector": "packaged foods",
+  "biz": "makes frozen meals and snack products for supermarkets",
+  "ticker": "YORF",
+  "price": 89.22,
+  "rel_monthly": [
+   0.98637,
+   0.99321,
+   1.03495,
+   0.97972,
+   0.9691,
+   1.0
+  ],
+  "hi52": 1.1889,
+  "lo52": 0.8536,
+  "day_chg": 0.7,
+  "rev_growth": -1.3,
+  "op_margin": 18.7,
+  "pe": 19.6,
+  "de": 0.33,
+  "div": 1.2,
+  "news_t": [
+   "{n} completed a routine refinancing of an existing credit line.",
+   "{n} warned that input costs may pressure margins next year.",
+   "{n} reduced its debt ahead of schedule."
+  ]
+ },
+ {
+  "id": "H125",
+  "base": "Fenvern",
+  "suffix": "Logistics",
+  "sector": "freight and logistics",
+  "biz": "runs trucking routes and regional warehouses",
+  "ticker": "FENL",
+  "price": 147.22,
+  "rel_monthly": [
+   1.10801,
+   1.09609,
+   1.03808,
+   1.04874,
+   1.01659,
+   1.0
+  ],
+  "hi52": 1.2248,
+  "lo52": 0.9151,
+  "day_chg": 0.6,
+  "rev_growth": 3.4,
+  "op_margin": 12.5,
+  "pe": 18.7,
+  "de": 0.52,
+  "div": 3.3,
+  "news_t": [
+   "{n} reduced its debt ahead of schedule.",
+   "{n} reported a one-time charge related to a facility closure.",
+   "{n} opened a new regional office."
+  ]
+ },
+ {
+  "id": "H126",
+  "base": "Tormont",
+  "suffix": "Brands",
+  "sector": "household products",
+  "biz": "makes cleaning products and paper towels",
+  "ticker": "TORB",
+  "price": 53.22,
+  "rel_monthly": [
+   0.97854,
+   0.96827,
+   0.97185,
+   0.9779,
+   1.03882,
+   1.0
+  ],
+  "hi52": 1.112,
+  "lo52": 0.6625,
+  "day_chg": -0.3,
+  "rev_growth": 14.5,
+  "op_margin": 3.6,
+  "pe": 18.0,
+  "de": 0.25,
+  "div": 2.3,
+  "news_t": [
+   "{n} will present at an industry conference next month.",
+   "{n} lost a mid-sized contract to a competitor.",
+   "{n} signed a multi-year supply agreement with a large customer."
+  ]
+ },
+ {
+  "id": "H127",
+  "base": "Ushmore",
+  "suffix": "Industries",
+  "sector": "industrial equipment",
+  "biz": "manufactures pumps and valves for factories",
+  "ticker": "USHI",
+  "price": 117.22,
+  "rel_monthly": [
+   0.96454,
+   0.97194,
+   0.89486,
+   0.96894,
+   0.9967,
+   1.0
+  ],
+  "hi52": 1.339,
+  "lo52": 0.7206,
+  "day_chg": -1.0,
+  "rev_growth": 23.0,
+  "op_margin": 9.6,
+  "pe": 21.0,
+  "de": 1.95,
+  "div": 3.4,
+  "news_t": [
+   "{n} raised its full-year revenue guidance last quarter.",
+   "{n} warned that input costs may pressure margins next year.",
+   "{n} appointed a new independent board member."
+  ]
+ },
+ {
+  "id": "H128",
+  "base": "Casmore",
+  "suffix": "Retail",
+  "sector": "home-goods retail",
+  "biz": "operates furniture and home-goods stores",
+  "ticker": "CASR",
+  "price": 176.22,
+  "rel_monthly": [
+   0.90988,
+   0.83392,
+   0.85514,
+   0.95137,
+   0.92967,
+   1.0
+  ],
+  "hi52": 1.2186,
+  "lo52": 0.8775,
+  "day_chg": 0.1,
+  "rev_growth": -4.5,
+  "op_margin": 5.2,
+  "pe": 15.8,
+  "de": 1.53,
+  "div": 2.8,
+  "news_t": [
+   "{n} opened a new regional office.",
+   "{n} won a contract with a national retailer.",
+   "{n} lost a mid-sized contract to a competitor."
+  ]
+ },
+ {
+  "id": "H129",
+  "base": "Brenley",
+  "suffix": "Energy",
+  "sector": "natural gas utility",
+  "biz": "supplies natural gas to homes in three states",
+  "ticker": "BREE",
+  "price": 150.22,
+  "rel_monthly": [
+   1.01673,
+   1.01092,
+   0.9303,
+   0.99796,
+   1.04518,
+   1.0
+  ],
+  "hi52": 1.303,
+  "lo52": 0.7538,
+  "day_chg": -0.5,
+  "rev_growth": 9.9,
+  "op_margin": 9.6,
+  "pe": 11.2,
+  "de": 0.37,
+  "div": 3.5,
+  "news_t": [
+   "{n} will present at an industry conference next month.",
+   "{n} warned that input costs may pressure margins next year.",
+   "{n} won a contract with a national retailer."
+  ]
+ },
+ {
+  "id": "H130",
+  "base": "Quarfield",
+  "suffix": "Health",
+  "sector": "medical supplies",
+  "biz": "distributes bandages, gloves and hospital supplies",
+  "ticker": "QUAH",
+  "price": 169.22,
+  "rel_monthly": [
+   1.01349,
+   1.05024,
+   1.05825,
+   1.03334,
+   0.95414,
+   1.0
+  ],
+  "hi52": 1.1793,
+  "lo52": 0.7296,
+  "day_chg": -0.8,
+  "rev_growth": 16.9,
+  "op_margin": 16.8,
+  "pe": 9.4,
+  "de": 1.26,
+  "div": 0.2,
+  "news_t": [
+   "{n} reduced its debt ahead of schedule.",
+   "{n} opened a new regional office.",
+   "{n} reported a one-time charge related to a facility closure."
+  ]
+ },
+ {
+  "id": "H131",
+  "base": "Eldvern",
+  "suffix": "Health",
+  "sector": "medical supplies",
+  "biz": "distributes bandages, gloves and hospital supplies",
+  "ticker": "ELDH",
+  "price": 22.22,
+  "rel_monthly": [
+   0.93138,
+   0.95038,
+   0.98353,
+   0.98163,
+   0.98261,
+   1.0
+  ],
+  "hi52": 1.2557,
+  "lo52": 0.7985,
+  "day_chg": -1.3,
+  "rev_growth": -1.7,
+  "op_margin": 19.2,
+  "pe": 27.8,
+  "de": 1.53,
+  "div": 3.8,
+  "news_t": [
+   "{n} appointed a new independent board member.",
+   "{n} won a contract with a national retailer.",
+   "{n} reported a one-time charge related to a facility closure."
+  ]
+ },
+ {
+  "id": "H132",
+  "base": "Bayby",
+  "suffix": "Retail",
+  "sector": "home-goods retail",
+  "biz": "operates furniture and home-goods stores",
+  "ticker": "BAYR",
+  "price": 66.22,
+  "rel_monthly": [
+   0.94139,
+   0.94881,
+   0.92128,
+   0.92568,
+   0.96561,
+   1.0
+  ],
+  "hi52": 1.3282,
+  "lo52": 0.8806,
+  "day_chg": -0.6,
+  "rev_growth": -6.9,
+  "op_margin": 11.3,
+  "pe": 9.5,
+  "de": 1.56,
+  "div": 0.5,
+  "news_t": [
+   "{n} recalled a small batch of products.",
+   "{n} appointed a new independent board member.",
+   "{n} won a contract with a national retailer."
+  ]
+ },
+ {
+  "id": "H133",
+  "base": "Orlvern",
+  "suffix": "Retail",
+  "sector": "home-goods retail",
+  "biz": "operates furniture and home-goods stores",
+  "ticker": "ORLR",
+  "price": 53.22,
+  "rel_monthly": [
+   0.91671,
+   0.94921,
+   1.07212,
+   1.13379,
+   1.042,
+   1.0
+  ],
+  "hi52": 1.2509,
+  "lo52": 0.837,
+  "day_chg": -1.2,
+  "rev_growth": 9.6,
+  "op_margin": 7.1,
+  "pe": 16.9,
+  "de": 1.84,
+  "div": 2.6,
+  "news_t": [
+   "{n} raised its full-year revenue guidance last quarter.",
+   "{n} will present at an industry conference next month.",
+   "{n} reported a one-time charge related to a facility closure."
+  ]
+ },
+ {
+  "id": "H134",
+  "base": "Gardale",
+  "suffix": "Materials",
+  "sector": "building materials",
+  "biz": "produces cement, gravel and concrete blocks",
+  "ticker": "GARM",
+  "price": 132.22,
+  "rel_monthly": [
+   1.19137,
+   1.14516,
+   1.09416,
+   1.03843,
+   1.10865,
+   1.0
+  ],
+  "hi52": 1.2608,
+  "lo52": 0.7058,
+  "day_chg": 0.1,
+  "rev_growth": 4.9,
+  "op_margin": 17.3,
+  "pe": 8.8,
+  "de": 1.96,
+  "div": 1.3,
+  "news_t": [
+   "{n} raised its full-year revenue guidance last quarter.",
+   "{n} lost a mid-sized contract to a competitor.",
+   "{n} completed a routine refinancing of an existing credit line."
+  ]
+ },
+ {
+  "id": "H135",
+  "base": "Holvern",
+  "suffix": "Industries",
+  "sector": "industrial equipment",
+  "biz": "manufactures pumps and valves for factories",
+  "ticker": "HOLI",
+  "price": 145.22,
+  "rel_monthly": [
+   1.08186,
+   1.05157,
+   0.97742,
+   0.94587,
+   0.94115,
+   1.0
+  ],
+  "hi52": 1.3268,
+  "lo52": 0.8034,
+  "day_chg": -1.2,
+  "rev_growth": 24.9,
+  "op_margin": 16.7,
+  "pe": 26.5,
+  "de": 0.87,
+  "div": 3.6,
+  "news_t": [
+   "{n} reported a one-time charge related to a facility closure.",
+   "{n} signed a multi-year supply agreement with a large customer.",
+   "{n} appointed a new independent board member."
+  ]
+ },
+ {
+  "id": "H136",
+  "base": "Brenford",
+  "suffix": "Brands",
+  "sector": "household products",
+  "biz": "makes cleaning products and paper towels",
+  "ticker": "BREB",
+  "price": 46.22,
+  "rel_monthly": [
+   0.89448,
+   0.91807,
+   0.95098,
+   1.1029,
+   0.98065,
+   1.0
+  ],
+  "hi52": 1.3206,
+  "lo52": 0.8096,
+  "day_chg": 0.2,
+  "rev_growth": 19.7,
+  "op_margin": 15.8,
+  "pe": 25.1,
+  "de": 1.11,
+  "div": 2.8,
+  "news_t": [
+   "{n} opened a new regional office.",
+   "{n} lost a mid-sized contract to a competitor.",
+   "{n} reduced its debt ahead of schedule."
+  ]
+ },
+ {
+  "id": "H137",
+  "base": "Orlwick",
+  "suffix": "Retail",
+  "sector": "home-goods retail",
+  "biz": "operates furniture and home-goods stores",
+  "ticker": "ORLR",
+  "price": 22.22,
+  "rel_monthly": [
+   0.93216,
+   0.97016,
+   0.94014,
+   0.9327,
+   0.94351,
+   1.0
+  ],
+  "hi52": 1.111,
+  "lo52": 0.8163,
+  "day_chg": 0.3,
+  "rev_growth": -7.5,
+  "op_margin": 19.0,
+  "pe": 27.9,
+  "de": 1.77,
+  "div": 1.4,
+  "news_t": [
+   "{n} will present at an industry conference next month.",
+   "{n} raised its full-year revenue guidance last quarter.",
+   "{n} recalled a small batch of products."
+  ]
+ },
+ {
+  "id": "H138",
+  "base": "Rosmore",
+  "suffix": "Industries",
+  "sector": "industrial equipment",
+  "biz": "manufactures pumps and valves for factories",
+  "ticker": "ROSI",
+  "price": 122.22,
+  "rel_monthly": [
+   0.93455,
+   0.9355,
+   0.90132,
+   0.91511,
+   0.9515,
+   1.0
+  ],
+  "hi52": 1.2659,
+  "lo52": 0.8644,
+  "day_chg": 0.7,
+  "rev_growth": 0.9,
+  "op_margin": 10.7,
+  "pe": 18.3,
+  "de": 0.18,
+  "div": 1.7,
+  "news_t": [
+   "{n} lost a mid-sized contract to a competitor.",
+   "{n} won a contract with a national retailer.",
+   "{n} opened a new regional office."
+  ]
+ },
+ {
+  "id": "H139",
+  "base": "Vernfield",
+  "suffix": "Foods",
+  "sector": "packaged foods",
+  "biz": "makes frozen meals and snack products for supermarkets",
+  "ticker": "VERF",
+  "price": 100.22,
+  "rel_monthly": [
+   1.0004,
+   1.06948,
+   1.06059,
+   1.12195,
+   1.06572,
+   1.0
+  ],
+  "hi52": 1.1235,
+  "lo52": 0.7276,
+  "day_chg": -1.4,
+  "rev_growth": 3.5,
+  "op_margin": 3.0,
+  "pe": 11.4,
+  "de": 0.16,
+  "div": 2.1,
+  "news_t": [
+   "{n} raised its full-year revenue guidance last quarter.",
+   "{n} reported a one-time charge related to a facility closure.",
+   "{n} appointed a new independent board member."
+  ]
+ },
+ {
+  "id": "H140",
+  "base": "Presfield",
+  "suffix": "Energy",
+  "sector": "natural gas utility",
+  "biz": "supplies natural gas to homes in three states",
+  "ticker": "PREE",
+  "price": 176.22,
+  "rel_monthly": [
+   1.2709,
+   1.17335,
+   1.07938,
+   1.08322,
+   1.01913,
+   1.0
+  ],
+  "hi52": 1.1283,
+  "lo52": 0.6789,
+  "day_chg": 1.2,
+  "rev_growth": -5.1,
+  "op_margin": 6.7,
+  "pe": 8.0,
+  "de": 1.82,
+  "div": 1.1,
+  "news_t": [
+   "{n} raised its full-year revenue guidance last quarter.",
+   "{n} warned that input costs may pressure margins next year.",
+   "{n} will present at an industry conference next month."
+  ]
+ },
+ {
+  "id": "H141",
+  "base": "Iversford",
+  "suffix": "Health",
+  "sector": "medical supplies",
+  "biz": "distributes bandages, gloves and hospital supplies",
+  "ticker": "IVEH",
+  "price": 129.22,
+  "rel_monthly": [
+   0.9391,
+   0.98478,
+   0.95019,
+   0.91722,
+   0.92489,
+   1.0
+  ],
+  "hi52": 1.2843,
+  "lo52": 0.8145,
+  "day_chg": -1.2,
+  "rev_growth": 23.0,
+  "op_margin": 17.7,
+  "pe": 22.0,
+  "de": 1.73,
+  "div": 0.7,
+  "news_t": [
+   "{n} appointed a new independent board member.",
+   "{n} warned that input costs may pressure margins next year.",
+   "{n} signed a multi-year supply agreement with a large customer."
+  ]
+ },
+ {
+  "id": "H142",
+  "base": "Holley",
+  "suffix": "Brands",
+  "sector": "household products",
+  "biz": "makes cleaning products and paper towels",
+  "ticker": "HOLB",
+  "price": 43.22,
+  "rel_monthly": [
+   0.90827,
+   0.97518,
+   1.05511,
+   1.03415,
+   0.96253,
+   1.0
+  ],
+  "hi52": 1.2404,
+  "lo52": 0.6946,
+  "day_chg": 0.2,
+  "rev_growth": -8.7,
+  "op_margin": 4.4,
+  "pe": 23.6,
+  "de": 1.45,
+  "div": 2.3,
+  "news_t": [
+   "{n} reduced its debt ahead of schedule.",
+   "{n} completed a routine refinancing of an existing credit line.",
+   "{n} lost a mid-sized contract to a competitor."
+  ]
+ },
+ {
+  "id": "H143",
+  "base": "Aldfield",
+  "suffix": "Health",
+  "sector": "medical supplies",
+  "biz": "distributes bandages, gloves and hospital supplies",
+  "ticker": "ALDH",
+  "price": 116.22,
+  "rel_monthly": [
+   0.95331,
+   1.01642,
+   1.00123,
+   0.89917,
+   0.90833,
+   1.0
+  ],
+  "hi52": 1.2096,
+  "lo52": 0.9238,
+  "day_chg": -1.4,
+  "rev_growth": 23.6,
+  "op_margin": 17.3,
+  "pe": 19.8,
+  "de": 0.1,
+  "div": 1.5,
+  "news_t": [
+   "{n} won a contract with a national retailer.",
+   "{n} reported a one-time charge related to a facility closure.",
+   "{n} will present at an industry conference next month."
+  ]
+ },
+ {
+  "id": "H144",
+  "base": "Brenby",
+  "suffix": "Logistics",
+  "sector": "freight and logistics",
+  "biz": "runs trucking routes and regional warehouses",
+  "ticker": "BREL",
+  "price": 17.22,
+  "rel_monthly": [
+   0.90155,
+   0.96706,
+   1.021,
+   1.0529,
+   1.06753,
+   1.0
+  ],
+  "hi52": 1.2461,
+  "lo52": 0.7193,
+  "day_chg": -0.1,
+  "rev_growth": -5.0,
+  "op_margin": 8.9,
+  "pe": 9.8,
+  "de": 0.14,
+  "div": 1.7,
+  "news_t": [
+   "{n} will present at an industry conference next month.",
+   "{n} reduced its debt ahead of schedule.",
+   "{n} warned that input costs may pressure margins next year."
+  ]
+ },
+ {
+  "id": "H145",
+  "base": "Everby",
+  "suffix": "Foods",
+  "sector": "packaged foods",
+  "biz": "makes frozen meals and snack products for supermarkets",
+  "ticker": "EVEF",
+  "price": 88.22,
+  "rel_monthly": [
+   0.85906,
+   0.9663,
+   0.9543,
+   0.9828,
+   0.95595,
+   1.0
+  ],
+  "hi52": 1.1032,
+  "lo52": 0.7583,
+  "day_chg": 1.2,
+  "rev_growth": 21.7,
+  "op_margin": 10.8,
+  "pe": 9.4,
+  "de": 0.8,
+  "div": 2.9,
+  "news_t": [
+   "{n} opened a new regional office.",
+   "{n} recalled a small batch of products.",
+   "{n} won a contract with a national retailer."
+  ]
+ },
+ {
+  "id": "H146",
+  "base": "Orlmont",
+  "suffix": "Retail",
+  "sector": "home-goods retail",
+  "biz": "operates furniture and home-goods stores",
+  "ticker": "ORLR",
+  "price": 175.22,
+  "rel_monthly": [
+   1.00071,
+   0.92996,
+   0.88831,
+   0.94265,
+   0.99758,
+   1.0
+  ],
+  "hi52": 1.0709,
+  "lo52": 0.7082,
+  "day_chg": -1.2,
+  "rev_growth": 23.1,
+  "op_margin": 19.7,
+  "pe": 13.9,
+  "de": 0.68,
+  "div": 3.8,
+  "news_t": [
+   "{n} appointed a new independent board member.",
+   "{n} lost a mid-sized contract to a competitor.",
+   "{n} won a contract with a national retailer."
+  ]
+ },
+ {
+  "id": "H147",
+  "base": "Rosstead",
+  "suffix": "Brands",
+  "sector": "household products",
+  "biz": "makes cleaning products and paper towels",
+  "ticker": "ROSB",
+  "price": 83.22,
+  "rel_monthly": [
+   0.85149,
+   0.87672,
+   0.94499,
+   0.93659,
+   1.01613,
+   1.0
+  ],
+  "hi52": 1.1874,
+  "lo52": 0.7015,
+  "day_chg": -1.4,
+  "rev_growth": 13.9,
+  "op_margin": 8.1,
+  "pe": 12.0,
+  "de": 0.31,
+  "div": 0.9,
+  "news_t": [
+   "{n} won a contract with a national retailer.",
+   "{n} warned that input costs may pressure margins next year.",
+   "{n} opened a new regional office."
+  ]
+ },
+ {
+  "id": "H148",
+  "base": "Fairvern",
+  "suffix": "Energy",
+  "sector": "natural gas utility",
+  "biz": "supplies natural gas to homes in three states",
+  "ticker": "FAIE",
+  "price": 29.22,
+  "rel_monthly": [
+   0.87153,
+   0.91138,
+   0.96484,
+   0.88018,
+   0.98895,
+   1.0
+  ],
+  "hi52": 1.2455,
+  "lo52": 0.8826,
+  "day_chg": -0.2,
+  "rev_growth": 19.7,
+  "op_margin": 2.6,
+  "pe": 12.5,
+  "de": 1.74,
+  "div": 0.6,
+  "news_t": [
+   "{n} opened a new regional office.",
+   "{n} won a contract with a national retailer.",
+   "{n} reported a one-time charge related to a facility closure."
+  ]
+ },
+ {
+  "id": "H149",
+  "base": "Fendale",
+  "suffix": "Brands",
+  "sector": "household products",
+  "biz": "makes cleaning products and paper towels",
+  "ticker": "FENB",
+  "price": 105.22,
+  "rel_monthly": [
+   0.87019,
+   0.96145,
+   0.99287,
+   0.97004,
+   1.01306,
+   1.0
+  ],
+  "hi52": 1.1309,
+  "lo52": 0.8349,
+  "day_chg": -0.7,
+  "rev_growth": 16.1,
+  "op_margin": 6.0,
+  "pe": 10.2,
+  "de": 0.17,
+  "div": 3.5,
+  "news_t": [
+   "{n} won a contract with a national retailer.",
+   "{n} lost a mid-sized contract to a competitor.",
+   "{n} opened a new regional office."
+  ]
+ },
+ {
+  "id": "H150",
+  "base": "Fairmont",
+  "suffix": "Energy",
+  "sector": "natural gas utility",
+  "biz": "supplies natural gas to homes in three states",
+  "ticker": "FAIE",
+  "price": 67.22,
+  "rel_monthly": [
+   0.77581,
+   0.81672,
+   0.86067,
+   0.8682,
+   0.94214,
+   1.0
+  ],
+  "hi52": 1.1294,
+  "lo52": 0.8516,
+  "day_chg": 1.4,
+  "rev_growth": 11.8,
+  "op_margin": 5.0,
+  "pe": 18.8,
+  "de": 0.46,
+  "div": 1.1,
+  "news_t": [
+   "{n} raised its full-year revenue guidance last quarter.",
+   "{n} completed a routine refinancing of an existing credit line.",
+   "{n} reported a one-time charge related to a facility closure."
+  ]
+ },
+ {
+  "id": "H151",
+  "base": "Verndale",
+  "suffix": "Retail",
+  "sector": "home-goods retail",
+  "biz": "operates furniture and home-goods stores",
+  "ticker": "VERR",
+  "price": 130.22,
+  "rel_monthly": [
+   0.84566,
+   0.78734,
+   0.83806,
+   0.85803,
+   0.96095,
+   1.0
+  ],
+  "hi52": 1.1969,
+  "lo52": 0.8335,
+  "day_chg": -1.0,
+  "rev_growth": -9.3,
+  "op_margin": 9.2,
+  "pe": 20.9,
+  "de": 0.75,
+  "div": 3.5,
+  "news_t": [
+   "{n} recalled a small batch of products.",
+   "{n} signed a multi-year supply agreement with a large customer.",
+   "{n} opened a new regional office."
+  ]
+ },
+ {
+  "id": "H152",
+  "base": "Rosvern",
+  "suffix": "Industries",
+  "sector": "industrial equipment",
+  "biz": "manufactures pumps and valves for factories",
+  "ticker": "ROSI",
+  "price": 173.22,
+  "rel_monthly": [
+   1.17387,
+   1.2685,
+   1.12312,
+   1.09446,
+   1.01405,
+   1.0
+  ],
+  "hi52": 1.1286,
+  "lo52": 0.6892,
+  "day_chg": 1.2,
+  "rev_growth": -5.4,
+  "op_margin": 10.1,
+  "pe": 25.2,
+  "de": 1.63,
+  "div": 0.4,
+  "news_t": [
+   "{n} signed a multi-year supply agreement with a large customer.",
+   "{n} appointed a new independent board member.",
+   "{n} warned that input costs may pressure margins next year."
+  ]
+ },
+ {
+  "id": "H153",
+  "base": "Kestley",
+  "suffix": "Brands",
+  "sector": "household products",
+  "biz": "makes cleaning products and paper towels",
+  "ticker": "KESB",
+  "price": 65.22,
+  "rel_monthly": [
+   1.01317,
+   1.08475,
+   1.06634,
+   1.0844,
+   0.95241,
+   1.0
+  ],
+  "hi52": 1.2798,
+  "lo52": 0.7043,
+  "day_chg": -1.3,
+  "rev_growth": -2.4,
+  "op_margin": 8.7,
+  "pe": 29.3,
+  "de": 0.54,
+  "div": 1.5,
+  "news_t": [
+   "{n} raised its full-year revenue guidance last quarter.",
+   "{n} lost a mid-sized contract to a competitor.",
+   "{n} appointed a new independent board member."
+  ]
+ },
+ {
+  "id": "H154",
+  "base": "Holmore",
+  "suffix": "Materials",
+  "sector": "building materials",
+  "biz": "produces cement, gravel and concrete blocks",
+  "ticker": "HOLM",
+  "price": 23.22,
+  "rel_monthly": [
+   1.06362,
+   1.05201,
+   0.96155,
+   0.99931,
+   1.08403,
+   1.0
+  ],
+  "hi52": 1.2124,
+  "lo52": 0.6505,
+  "day_chg": 0.3,
+  "rev_growth": 24.6,
+  "op_margin": 16.0,
+  "pe": 17.0,
+  "de": 0.41,
+  "div": 0.7,
+  "news_t": [
+   "{n} raised its full-year revenue guidance last quarter.",
+   "{n} reported a one-time charge related to a facility closure.",
+   "{n} completed a routine refinancing of an existing credit line."
+  ]
+ },
+ {
+  "id": "H155",
+  "base": "Jorwick",
+  "suffix": "Materials",
+  "sector": "building materials",
+  "biz": "produces cement, gravel and concrete blocks",
+  "ticker": "JORM",
+  "price": 86.22,
+  "rel_monthly": [
+   1.09342,
+   1.15472,
+   1.20959,
+   1.11081,
+   0.94366,
+   1.0
+  ],
+  "hi52": 1.2352,
+  "lo52": 0.8287,
+  "day_chg": 0.2,
+  "rev_growth": -6.8,
+  "op_margin": 6.1,
+  "pe": 28.5,
+  "de": 0.93,
+  "div": 2.3,
+  "news_t": [
+   "{n} reported a one-time charge related to a facility closure.",
+   "{n} won a contract with a national retailer.",
+   "{n} opened a new regional office."
+  ]
+ },
+ {
+  "id": "H156",
+  "base": "Nessvern",
+  "suffix": "Materials",
+  "sector": "building materials",
+  "biz": "produces cement, gravel and concrete blocks",
+  "ticker": "NESM",
+  "price": 61.22,
+  "rel_monthly": [
+   0.87909,
+   0.8778,
+   0.90405,
+   0.93582,
+   0.88878,
+   1.0
+  ],
+  "hi52": 1.2082,
+  "lo52": 0.7895,
+  "day_chg": 1.0,
+  "rev_growth": -6.1,
+  "op_margin": 15.8,
+  "pe": 21.8,
+  "de": 0.76,
+  "div": 2.2,
+  "news_t": [
+   "{n} opened a new regional office.",
+   "{n} raised its full-year revenue guidance last quarter.",
+   "{n} warned that input costs may pressure margins next year."
+  ]
+ },
+ {
+  "id": "H157",
+  "base": "Fairstead",
+  "suffix": "Health",
+  "sector": "medical supplies",
+  "biz": "distributes bandages, gloves and hospital supplies",
+  "ticker": "FAIH",
+  "price": 45.22,
+  "rel_monthly": [
+   0.96736,
+   0.98076,
+   1.08633,
+   0.98016,
+   1.0185,
+   1.0
+  ],
+  "hi52": 1.1007,
+  "lo52": 0.7904,
+  "day_chg": 0.7,
+  "rev_growth": -3.0,
+  "op_margin": 7.5,
+  "pe": 26.4,
+  "de": 1.2,
+  "div": 1.4,
+  "news_t": [
+   "{n} signed a multi-year supply agreement with a large customer.",
+   "{n} lost a mid-sized contract to a competitor.",
+   "{n} appointed a new independent board member."
+  ]
+ },
+ {
+  "id": "H158",
+  "base": "Rosley",
+  "suffix": "Foods",
+  "sector": "packaged foods",
+  "biz": "makes frozen meals and snack products for supermarkets",
+  "ticker": "ROSF",
+  "price": 75.22,
+  "rel_monthly": [
+   1.1235,
+   1.08016,
+   1.03185,
+   1.11368,
+   1.13991,
+   1.0
+  ],
+  "hi52": 1.0807,
+  "lo52": 0.7038,
+  "day_chg": 0.4,
+  "rev_growth": 4.4,
+  "op_margin": 3.8,
+  "pe": 29.3,
+  "de": 1.86,
+  "div": 3.5,
+  "news_t": [
+   "{n} will present at an industry conference next month.",
+   "{n} recalled a small batch of products.",
+   "{n} signed a multi-year supply agreement with a large customer."
+  ]
+ },
+ {
+  "id": "H159",
+  "base": "Elddale",
+  "suffix": "Brands",
+  "sector": "household products",
+  "biz": "makes cleaning products and paper towels",
+  "ticker": "ELDB",
+  "price": 107.22,
+  "rel_monthly": [
+   0.90223,
+   0.93345,
+   0.92317,
+   0.99621,
+   0.96318,
+   1.0
+  ],
+  "hi52": 1.1519,
+  "lo52": 0.905,
+  "day_chg": 0.5,
+  "rev_growth": 5.8,
+  "op_margin": 14.1,
+  "pe": 14.7,
+  "de": 0.94,
+  "div": 3.1,
+  "news_t": [
+   "{n} reported a one-time charge related to a facility closure.",
+   "{n} won a contract with a national retailer.",
+   "{n} appointed a new independent board member."
+  ]
+ },
+ {
+  "id": "H160",
+  "base": "Halstead",
+  "suffix": "Foods",
+  "sector": "packaged foods",
+  "biz": "makes frozen meals and snack products for supermarkets",
+  "ticker": "HALF",
+  "price": 17.22,
+  "rel_monthly": [
+   1.03939,
+   1.06383,
+   1.05675,
+   1.07768,
+   1.01551,
+   1.0
+  ],
+  "hi52": 1.1178,
+  "lo52": 0.687,
+  "day_chg": 0.1,
+  "rev_growth": 6.9,
+  "op_margin": 9.7,
+  "pe": 19.6,
+  "de": 0.44,
+  "div": 3.6,
+  "news_t": [
+   "{n} completed a routine refinancing of an existing credit line.",
+   "{n} reported a one-time charge related to a facility closure.",
+   "{n} signed a multi-year supply agreement with a large customer."
+  ]
+ }
+]

@@ -1,0 +1,1 @@
+b3dfc8159ff212f7d91f56b693b335b168efd9d68edbdc1c75af3761cc214feb  companies_heldout.json  n=160 seed=4 generated=2026-11-18 (dev overlap: {'base_names': 0, 'dossiers': 0, 'ids': 0, 'tickers_shared (harmless)': 24})

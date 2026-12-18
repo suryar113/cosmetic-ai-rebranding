@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.pyc
+
+# Model responses, logs and generated reports (not part of the first release)
+out_devsmoke/
+out_heldout/
+*.jsonl
+*.log
+RESULTS_devsmoke.md
+RESULTS_heldout.md
+paper/panel_devsmoke/
+paper/panel_heldout/
+*.new
+
+# Local run state
+HELDOUT_LOCK
+.done_*
+
+# Archives
+*.zip
+
+# System files
+.DS_Store
